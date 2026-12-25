@@ -1,0 +1,80 @@
+{
+  "niche": "pickleball",
+  "title": "You Can't Blow on a Pickleball Anymore",
+  "hook": "Pickleball just changed this rule without telling anyone.",
+  "caption": "Starting January 1, blowing or waving at a live ball from the kitchen is a fault, even if the ball doesn't move. Let it land out, or hit it. 2027 USA Pickleball rule 10.C.6.\n\n#Pickleball #PickleballRules #PickleballTips #PaddleIQ",
+  "beats": [
+    {
+      "shotHint": "You are bent over in the kitchen, mouth open, blowing at a ball floating inches from your face.",
+      "narration": "Pickleball just changed this rule without telling anyone. You're bent over in the kitchen, blowing on a pickleball like it's a birthday candle.",
+      "visual": {
+        "camera": "court",
+        "shot": "dink",
+        "heading": "Blowing on it?"
+      }
+    },
+    {
+      "shotHint": "The ball drifts over the sideline and lands out. You stand up and celebrate.",
+      "narration": "And it's working. The ball drifts over the sideline and lands out. You stand up like you just won something.",
+      "visual": {
+        "camera": "court",
+        "shot": "out",
+        "heading": "It's working"
+      }
+    },
+    {
+      "shotHint": "Your opponent points at you while your arms come down.",
+      "narration": "You didn't. Starting January first, that's a fault. You can't blow at a live ball from the kitchen.",
+      "visual": {
+        "camera": "court",
+        "shot": "protest",
+        "heading": "Fault"
+      }
+    },
+    {
+      "shotHint": "You fan the paddle at a passing ball, then wave a cap at it.",
+      "narration": "You can't wave at it either. Not with your paddle. Not with your hat. Yes, the fucking rulebook actually says hat.",
+      "visual": {
+        "camera": "court",
+        "shot": "miss",
+        "heading": "No waving"
+      }
+    },
+    {
+      "shotHint": "The ball flies on unchanged while you blow at it.",
+      "narration": "And it doesn't matter if the ball moves. Trying is enough.",
+      "visual": {
+        "camera": "court",
+        "shot": "body",
+        "heading": "Trying counts"
+      }
+    },
+    {
+      "shotHint": "A ball drifts wide. You step back and it lands outside the sideline.",
+      "narration": "So look at where it's going. If it's drifting out, back off and let it land.",
+      "visual": {
+        "camera": "court",
+        "shot": "line",
+        "heading": "Going out? Let it"
+      }
+    },
+    {
+      "shotHint": "A ball drops into the kitchen and you dink it back after the bounce.",
+      "narration": "If it's dropping in, hit it with your paddle.",
+      "visual": {
+        "camera": "court",
+        "shot": "bounce",
+        "heading": "Going in? Hit it"
+      }
+    },
+    {
+      "shotHint": "Toss the ball and wink.",
+      "narration": "Follow for more pickleball tips.",
+      "visual": {
+        "camera": "court",
+        "shot": "follow",
+        "heading": "Follow for more"
+      }
+    }
+  ]
+}

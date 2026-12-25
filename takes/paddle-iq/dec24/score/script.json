@@ -1,0 +1,80 @@
+{
+  "niche": "pickleball",
+  "title": "Why Pickleball Starts at 0-0-2 Instead of 0-0-1",
+  "hook": "Nobody has served yet. You’re already server two.",
+  "caption": "In standard doubles side-out scoring, call your score, their score, then the server number. The opening team starts on server two. Lose the rally and it's a side out. USA Pickleball rules 5.B and 6.B.2.\n\n#Pickleball #PickleballScoring #Doubles #PaddleIQ",
+  "beats": [
+    {
+      "shotHint": "You stare up at a scoreboard reading zero, zero, TWO, still holding the very first ball.",
+      "narration": "You haven't hit a single ball and somehow you're already server two.",
+      "visual": {
+        "camera": "court",
+        "shot": "protest",
+        "heading": "Server two?"
+      }
+    },
+    {
+      "shotHint": "Your partner readies his paddle as you hold the serve and the last digit flashes.",
+      "narration": "Zero, zero, two. Who the hell was server one? Nobody. Not yet.",
+      "visual": {
+        "camera": "court",
+        "shot": "ready",
+        "heading": "Opening score"
+      }
+    },
+    {
+      "shotHint": "Match the first zero to blue, the second to orange and the two to the player with the ball.",
+      "narration": "In doubles, with side-out scoring, you call your score, their score, then your server number.",
+      "visual": {
+        "camera": "court",
+        "shot": "serve",
+        "heading": "Three numbers"
+      }
+    },
+    {
+      "shotHint": "Highlight just the starting server, then show the serve from the right.",
+      "narration": "Normally, you and your partner both get a turn to serve. But the team that starts the game only gets one server that first time.",
+      "visual": {
+        "camera": "court",
+        "shot": "foot",
+        "heading": "Opening turn"
+      }
+    },
+    {
+      "shotHint": "Your serve flies beyond the baseline. Your partner raises his paddle for a turn.",
+      "narration": "So you start on two. Say you send that first serve six inches long. Your partner reaches for the ball.",
+      "visual": {
+        "camera": "court",
+        "shot": "long",
+        "heading": "Long"
+      }
+    },
+    {
+      "shotHint": "The serve transfers to the right-hand opponent, not your partner. Both scores remain zero.",
+      "narration": "Nope. That's a side out. The other team serves now. Still no points. Zero, zero, one.",
+      "visual": {
+        "camera": "court",
+        "shot": "reset",
+        "heading": "Side out"
+      }
+    },
+    {
+      "shotHint": "The new server misses long. The ball passes to the partner on the same team; the last digit changes to two.",
+      "narration": "If they lose that rally, their partner serves next. Zero, zero, two.",
+      "visual": {
+        "camera": "court",
+        "shot": "serve",
+        "heading": "Second server"
+      }
+    },
+    {
+      "shotHint": "Toss the ball and wink.",
+      "narration": "Follow for more pickleball tips.",
+      "visual": {
+        "camera": "court",
+        "shot": "follow",
+        "heading": "Follow for more"
+      }
+    }
+  ]
+}

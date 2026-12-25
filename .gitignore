@@ -1,0 +1,17 @@
+node_modules/
+.env*
+.venv/
+__pycache__/
+.DS_Store
+*.blend1
+*.log
+
+# Rebuilt from each take's .blend, voice.wav and scripts.
+takes/**/frames/
+takes/**/*.mp4
+takes/**/mix.wav
+takes/**/proof.blend
+takes/**/*.jpg
+takes/**/*.webp
+takes/**/*.png
+!takes/paddle-iq/*.png

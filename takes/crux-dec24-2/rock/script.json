@@ -1,0 +1,64 @@
+{
+  "niche": "bouldering",
+  "title": "Why You Can't Stand Up on a High Foothold",
+  "hook": "Your foot is up there. You are not.",
+  "caption": "Got your foot up high but can't stand on it? Place it, slide your hips over it, then push. That's a rockover. Try it on good holds first.\n\n#Bouldering #ClimbingTips #CruxLab",
+  "beats": [
+    {
+      "shotHint": "Your right shoe is on a hold near your waist while your hips hang far to the left.",
+      "narration": "Your foot is all the way up by your waist. And you still can't stand on it.",
+      "visual": {
+        "camera": "stuck"
+      }
+    },
+    {
+      "shotHint": "Elbows bend, the body rises an inch and sinks back.",
+      "narration": "So you pull harder with your arms. You go up about an inch. Then you sink right back down.",
+      "visual": {
+        "camera": "pull"
+      }
+    },
+    {
+      "shotHint": "Show the gap between the hips and the high foot.",
+      "narration": "Look at your hips. Your foot went right, but your ass stayed on the left.",
+      "visual": {
+        "camera": "gap"
+      }
+    },
+    {
+      "shotHint": "Hold the full move in one wide view.",
+      "narration": "This move is called a rockover. Place your foot, shift your weight, then stand.",
+      "visual": {
+        "camera": "name"
+      }
+    },
+    {
+      "shotHint": "The low leg pushes and the hips slide right until they sit above the high shoe.",
+      "narration": "Keep both hands on. Push off your lower foot and slide your hips across, until they're right over the high one.",
+      "visual": {
+        "camera": "shift"
+      }
+    },
+    {
+      "shotHint": "The high leg straightens and lifts the whole body.",
+      "narration": "Now press down through that foot. Your leg does the lifting, and your arms just keep you balanced.",
+      "visual": {
+        "camera": "stand"
+      }
+    },
+    {
+      "shotHint": "Balanced on the high foot, one hand reaches for the finish.",
+      "narration": "Get your weight over the foot first. Then reach for the next hold.",
+      "visual": {
+        "camera": "reach"
+      }
+    },
+    {
+      "shotHint": "Hold the balanced final position with a small settling movement.",
+      "narration": "Follow for more tips.",
+      "visual": {
+        "camera": "end"
+      }
+    }
+  ]
+}

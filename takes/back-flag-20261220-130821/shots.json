@@ -1,0 +1,10 @@
+[
+  {"label":"Spot the swing","camera":"quarter","accent":"hips"},
+  {"label":"Find the hinge","camera":"quarter","accent":"hinge"},
+  {"label":"Plant your right foot","camera":"rear","accent":"foot"},
+  {"label":"Cross behind","camera":"rear","accent":"shoe"},
+  {"label":"Center your weight","camera":"rear","accent":"hinge"},
+  {"label":"Hover your left hand","camera":"shoulder","accent":"hand"},
+  {"label":"Extend a little farther","camera":"rear","accent":"shoe"},
+  {"label":"Reach with control","camera":"quarter","accent":"hand"}
+]

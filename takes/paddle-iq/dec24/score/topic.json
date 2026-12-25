@@ -1,0 +1,7 @@
+{
+  "source": "https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf",
+  "slug": "opening-server-two",
+  "mistake": "Waiting for a second teammate to serve after the opening side out.",
+  "fix": "Call zero, zero, two at the start. After the first side out the other team starts with server one.",
+  "why": "Only the starting server serves during the opening service rotation in traditional doubles."
+}

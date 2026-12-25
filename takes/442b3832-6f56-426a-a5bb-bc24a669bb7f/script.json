@@ -1,0 +1,89 @@
+{
+  "title": "You Lost the Point Without Returning the Serve | Nasty Nelson",
+  "hook": "Your fault?",
+  "caption": "The serve is heading for the wrong box. It still hits you before it bounces. Who loses the rally? Watch the server even when your partner is receiving, and let a misdirected serve land.\n\n#Pickleball #NastyNelson #PickleballRules #PaddleIQ",
+  "niche": "pickleball",
+  "beats": [
+    {
+      "shotHint": "A serve catches you in the shirt with your partner waiting to receive.",
+      "narration": "You just lost a point. You weren't even the one returning the serve.",
+      "visual": {
+        "camera": "court",
+        "shot": "body",
+        "heading": "Your fault?"
+      }
+    },
+    {
+      "shotHint": "You turn away to coach your partner while the serve approaches.",
+      "narration": "You were standing at the kitchen, telling your partner to watch the ball. Excellent advice.",
+      "visual": {
+        "camera": "court",
+        "shot": "ready",
+        "heading": "Watch the ball"
+      }
+    },
+    {
+      "shotHint": "Replay the impact in slow motion.",
+      "narration": "Here's the part where it hits you. That's a Nasty Nelson.",
+      "visual": {
+        "camera": "court",
+        "shot": "body",
+        "heading": "Nasty Nelson"
+      }
+    },
+    {
+      "shotHint": "Trace the flight straight to your shirt, before any bounce.",
+      "narration": "If the serve hits you before it bounces, it's your team's fault.",
+      "visual": {
+        "camera": "court",
+        "shot": "serve",
+        "heading": "Before the bounce"
+      }
+    },
+    {
+      "shotHint": "Outline the correct and incorrect service courts.",
+      "narration": "Even if that ball was headed for the wrong box.",
+      "visual": {
+        "camera": "court",
+        "shot": "out",
+        "heading": "Wrong box"
+      }
+    },
+    {
+      "shotHint": "Face the server this time and follow the ball.",
+      "narration": "So keep your eyes on the server. If it's coming straight at you,",
+      "visual": {
+        "camera": "court",
+        "shot": "ready",
+        "heading": "Eyes up"
+      }
+    },
+    {
+      "shotHint": "Sidestep and let the ball land in the wrong box.",
+      "narration": "get the hell out of the way. Let it land. Wrong box. Their fault.",
+      "visual": {
+        "camera": "court",
+        "shot": "miss",
+        "heading": "Move aside"
+      }
+    },
+    {
+      "shotHint": "Your partner offers the same advice back to you.",
+      "narration": "Your partner has a little tip for you. Watch the ball.",
+      "visual": {
+        "camera": "court",
+        "shot": "protest",
+        "heading": "Watch the ball"
+      }
+    },
+    {
+      "shotHint": "Paddle IQ tosses the ball, catches it and winks.",
+      "narration": "Follow for more pickleball tips.",
+      "visual": {
+        "camera": "court",
+        "shot": "follow",
+        "heading": "Follow for more"
+      }
+    }
+  ]
+}

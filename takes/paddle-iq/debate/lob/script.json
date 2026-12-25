@@ -1,0 +1,33 @@
+{
+  "niche": "pickleball",
+  "title": "Why You Should Lob More in Pickleball",
+  "hook": "Your lobs aren't cheap. Hit more.",
+  "caption": "Wait until they lean over the kitchen, set up like it's a dink, then lift it over the backhand shoulder. Is a good lob a cheap shot?\n\n#Pickleball #PickleballLob #PickleballTips #PaddleIQ",
+  "beats": [
+    {
+      "shotHint": "The ball floats over two opponents leaning into the kitchen, both staring straight up. You're grinning.",
+      "narration": "People call your lobs cheap. You should hit more of them.",
+      "visual": { "camera": "court", "shot": "smug", "heading": "Cheap shot?" }
+    },
+    {
+      "shotHint": "Side view: an opponent's weight tips over his toes, with a red arrow pointing at the net.",
+      "narration": "When they're leaning over the kitchen, their weight is going the wrong way.",
+      "visual": { "camera": "court", "shot": "dink", "heading": "Wait for the lean" }
+    },
+    {
+      "shotHint": "Your dink setup, unchanged. At contact you lift, and a green arc clears his non-paddle shoulder.",
+      "narration": "Set up like your normal dink, then lift it over their backhand shoulder.",
+      "visual": { "camera": "court", "shot": "drop", "heading": "Backhand shoulder" }
+    },
+    {
+      "shotHint": "Both opponents turn and scramble for the baseline. You're alone at the kitchen line, paddle up.",
+      "narration": "Now they're chasing it, and you've got the whole damn kitchen line.",
+      "visual": { "camera": "court", "shot": "winner", "heading": "They're chasing" }
+    },
+    {
+      "shotHint": "One opponent throws his arms up at you from the baseline. You shrug.",
+      "narration": "Cheap shot, or are they just mad it worked?",
+      "visual": { "camera": "court", "shot": "protest", "heading": "They're mad" }
+    }
+  ]
+}

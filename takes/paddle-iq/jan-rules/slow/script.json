@@ -1,0 +1,80 @@
+{
+  "niche": "pickleball",
+  "title": "A Slow Serve Isn't an Automatic Fault Anymore",
+  "hook": "Pickleball just changed this rule without telling anyone.",
+  "caption": "Starting January 1, going past ten seconds isn't an automatic fault. With a referee, it's a warning first. So don't freeze in your crouch waiting on him. 2027 USA Pickleball rules 6.D and 22.B.10.\n\n#Pickleball #PickleballRules #PickleballTips #PaddleIQ",
+  "beats": [
+    {
+      "shotHint": "You are in a deep shaking crouch while the server across the net adjusts his hat.",
+      "narration": "Pickleball just changed this rule without telling anyone. You've been crouched here so long your legs are shaking.",
+      "visual": {
+        "camera": "court",
+        "shot": "ready",
+        "heading": "Any day now"
+      }
+    },
+    {
+      "shotHint": "The server bounces the ball again and again, then fixes his cap.",
+      "narration": "He called the score. He bounced the ball nine times. Now he's fixing his fucking hat.",
+      "visual": {
+        "camera": "court",
+        "shot": "serve",
+        "heading": "Still waiting"
+      }
+    },
+    {
+      "shotHint": "You throw your hand up to call it, and the server just looks at you.",
+      "narration": "You count to ten and yell, fault. Nope. Not anymore.",
+      "visual": {
+        "camera": "court",
+        "shot": "protest",
+        "heading": "Fault?"
+      }
+    },
+    {
+      "shotHint": "The server holds the ball with his paddle low while a plain ten second count runs.",
+      "narration": "Starting January first, a slow serve isn't an automatic fault. He's still supposed to serve within ten seconds.",
+      "visual": {
+        "camera": "court",
+        "shot": "foot",
+        "heading": "Not automatic"
+      }
+    },
+    {
+      "shotHint": "The server lowers the ball and starts his routine again.",
+      "narration": "But if there's a referee, the first time is just a warning, and they call the score again. After that, it's a technical warning.",
+      "visual": {
+        "camera": "court",
+        "shot": "reset",
+        "heading": "Warning first"
+      }
+    },
+    {
+      "shotHint": "You rise out of the crouch, shake out your legs and keep your eyes on his paddle.",
+      "narration": "In a casual game, there's no referee to warn him. So stop holding that crouch. Stand tall, stay loose, and keep your eyes on his paddle.",
+      "visual": {
+        "camera": "court",
+        "shot": "smug",
+        "heading": "Stand tall"
+      }
+    },
+    {
+      "shotHint": "His swing starts, you drop low and return the serve cleanly.",
+      "narration": "When he starts his swing, get low. Now your legs still work when the ball gets there.",
+      "visual": {
+        "camera": "court",
+        "shot": "return",
+        "heading": "Now get low"
+      }
+    },
+    {
+      "shotHint": "Toss the ball and wink.",
+      "narration": "Follow for more pickleball tips.",
+      "visual": {
+        "camera": "court",
+        "shot": "follow",
+        "heading": "Follow for more"
+      }
+    }
+  ]
+}

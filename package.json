@@ -1,0 +1,13 @@
+{
+  "name": "glacier-videos",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@9.15.9",
+  "engines": { "node": "24.x" },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "voice": "node --env-file=.env tools/voice.ts"
+  },
+  "dependencies": { "zod": "^4.6.7" },
+  "devDependencies": { "@types/node": "^26.6.12", "typescript": "^7.1.2" }
+}

@@ -1,0 +1,71 @@
+{
+  "niche": "pickleball",
+  "title": "This Pickleball Winner Never Went Over the Net",
+  "hook": "Can this shot count?",
+  "caption": "A wide dink gives you an angle around the net post. Let it bounce, stay low and aim back inside the court. Have you ever hit an ATP?\n\n#Pickleball #AroundThePost #ATP #PickleballTips #PaddleIQ",
+  "beats": [
+    {
+      "narration": "You just hit a winner that went six inches off the ground.",
+      "shotHint": "The ball skims around the outside of the net post.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "Your opponent says it didn't go over the net. He's absolutely right. You still win the rally.",
+      "shotHint": "Show the objection and replay the in-bounds winner.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "This is called an around the post, or an A T P.",
+      "shotHint": "Identify the around-the-post return.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "When your opponent hits a really sharp crosscourt dink, don't rush to hit it back.",
+      "shotHint": "Follow the sharp crosscourt dink.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "Let it travel wider after the bounce. Get low.",
+      "shotHint": "Let the bounce carry wide and get low.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "Now you've got a clear path around the outside of the post.",
+      "shotHint": "Show the open path outside the post.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "You can hit it below net height. Just clear the post and land it inside the court.",
+      "shotHint": "Track the low return to its landing in the court.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "You've spent six months trying to get the ball over that fucking thing. Turns out you can just go around it.",
+      "shotHint": "Contrast going over the net with going around it.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "Follow for more pickleball tips.",
+      "shotHint": "Paddle IQ tosses the ball, catches it and winks.",
+      "visual": {
+        "camera": "court"
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "niche": "pickleball",
+  "title": "Why Catching an Out Ball Costs You the Point",
+  "hook": "It was going out. You still lost.",
+  "caption": "That ball was going way out. But it's live until it lands, so if it touches you or you catch it first, it's your fault. Move, let it bounce, then call it. USA Pickleball rule 10.C.3.\n\n#Pickleball #PickleballRules #PickleballTips #PaddleIQ",
+  "beats": [
+    {
+      "shotHint": "You are a full stride behind the baseline with the live ball already caught in your free hand.",
+      "narration": "This ball was flying way past the baseline. You still lost the point.",
+      "visual": {
+        "camera": "court",
+        "shot": "hand",
+        "heading": "Going out?"
+      }
+    },
+    {
+      "shotHint": "Replay from behind: the drive sails over the court toward your chest and you catch it.",
+      "narration": "You're standing behind the court. It's coming straight at your chest. So you catch it. Very polite.",
+      "visual": {
+        "camera": "court",
+        "shot": "long",
+        "heading": "Nice catch"
+      }
+    },
+    {
+      "shotHint": "Your opponent throws both arms up and celebrates while you hold the ball out to him.",
+      "narration": "You hold it out to your opponent. He's already fucking celebrating.",
+      "visual": {
+        "camera": "court",
+        "shot": "winner",
+        "heading": "Why is he happy?"
+      }
+    },
+    {
+      "shotHint": "Freeze the ball in the air just before your hand, still above the ground.",
+      "narration": "Here's why. When you caught it, that ball was still live. It isn't out until it lands out.",
+      "visual": {
+        "camera": "court",
+        "shot": "body",
+        "heading": "Still live"
+      }
+    },
+    {
+      "shotHint": "Show the ball touching you, then the painted line in front of your feet.",
+      "narration": "If it touches you first, that's your fault. Standing outside the court doesn't save you.",
+      "visual": {
+        "camera": "court",
+        "shot": "foot",
+        "heading": "Touched you"
+      }
+    },
+    {
+      "shotHint": "Same drive again. You sidestep and pull the paddle clear as it passes.",
+      "narration": "Same shot again. This time, get your body and your paddle out of the way.",
+      "visual": {
+        "camera": "court",
+        "shot": "miss",
+        "heading": "Get clear"
+      }
+    },
+    {
+      "shotHint": "The ball lands well behind the baseline and bounces away.",
+      "narration": "Let it hit the ground behind the line. Now it's out, and you win the rally.",
+      "visual": {
+        "camera": "court",
+        "shot": "out",
+        "heading": "Now it is out"
+      }
+    },
+    {
+      "shotHint": "Toss the ball and wink.",
+      "narration": "Follow for more pickleball tips.",
+      "visual": {
+        "camera": "court",
+        "shot": "follow",
+        "heading": "Follow for more"
+      }
+    }
+  ]
+}

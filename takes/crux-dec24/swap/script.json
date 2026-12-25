@@ -1,0 +1,64 @@
+{
+  "niche": "bouldering",
+  "title": "Why You Miss the Foothold You Were Just Standing On",
+  "hook": "You just kicked your own foot off the wall.",
+  "caption": "On a foothold wide enough for both toes, leave room for the second shoe on your first step. Place it, shift your weight, then lift the first foot.\n\n#Bouldering #ClimbingTips #CruxLab",
+  "beats": [
+    {
+      "shotHint": "Two shoes collide over one orange ledge. Both miss and swing away while the hands stay locked.",
+      "narration": "You just kicked your own foot off the wall. With your other foot.",
+      "visual": {
+        "camera": "kick"
+      }
+    },
+    {
+      "shotHint": "Pip looks down at the ledge, then across to the next step on the left.",
+      "narration": "You need your right foot on that orange hold so you can step out left. One problem.",
+      "visual": {
+        "camera": "plan"
+      }
+    },
+    {
+      "shotHint": "A close-up shows the left shoe parked in the middle and the right toe poking at the edge.",
+      "narration": "Your left foot is parked right in the fucking middle.",
+      "visual": {
+        "camera": "blocked"
+      }
+    },
+    {
+      "shotHint": "Replay the attempted hop, missed edge and weight landing on the arms.",
+      "narration": "So you do a little hop. You miss. Now you're hanging by your hands.",
+      "visual": {
+        "camera": "miss"
+      }
+    },
+    {
+      "shotHint": "From above, reveal the two available patches of rubber-sized space on the ledge.",
+      "narration": "Watch the first step again. This hold is wide enough for two toes, if you leave room.",
+      "visual": {
+        "camera": "space"
+      }
+    },
+    {
+      "shotHint": "The left shoe lands on the left end. The right shoe comes in beside it.",
+      "narration": "Put your left toe on the left edge. Bring your right toe in beside it.",
+      "visual": {
+        "camera": "left"
+      }
+    },
+    {
+      "shotHint": "Weight rolls onto the right shoe before the left foot moves to the next hold.",
+      "narration": "Shift your weight onto your right foot. Once it's loaded, lift your left foot and step across.",
+      "visual": {
+        "camera": "weight"
+      }
+    },
+    {
+      "shotHint": "Hold the balanced final position with a small settling movement.",
+      "narration": "Follow for more tips.",
+      "visual": {
+        "camera": "end"
+      }
+    }
+  ]
+}

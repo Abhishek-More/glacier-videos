@@ -1,0 +1,64 @@
+{
+  "niche": "pickleball",
+  "title": "Both Feet Out. Still a Kitchen Fault?",
+  "hook": "Whose feet count?",
+  "caption": "Your shoes never touch the kitchen. Your partner’s do. Does the volley count? Watch what happens when you grab their shirt.\n\n#Pickleball #PickleballRules #Doubles #KitchenFault #PaddleIQ",
+  "beats": [
+    {
+      "narration": "You just hit the best volley of your life. And your partner's shirt is about to ruin it.",
+      "shotHint": "A falling player grabs a teammate’s shirt.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "You're falling into the kitchen. So you grab your partner. Excellent reflexes.",
+      "shotHint": "Replay the grab as momentum carries the player forward.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "Look at your feet. Both outside. Not even touching the line.",
+      "shotHint": "Spotlight both shoes behind the kitchen line.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "Now look at his. Shit.",
+      "shotHint": "Reveal the teammate’s foot inside the kitchen.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "If your momentum from a volley makes you touch someone who's touching the kitchen, that's a fault. Even if the ball is already dead.",
+      "shotHint": "Link the volley, the grab, and the grounded shoe.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "But if your partner's completely outside the kitchen, he can actually catch you.",
+      "shotHint": "Replay with the supporting teammate outside the kitchen.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "You save the rally. And discover why those shorts came with a fucking drawstring.",
+      "shotHint": "The shorts catch saves the rally.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "Follow for more pickleball tips.",
+      "shotHint": "Paddle IQ tosses the ball, catches it and winks.",
+      "visual": {
+        "camera": "court"
+      }
+    }
+  ]
+}

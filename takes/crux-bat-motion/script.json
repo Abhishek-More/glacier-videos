@@ -1,0 +1,57 @@
+{
+  "niche": "bouldering",
+  "title": "How Climbers Hang Upside Down Without Using Their Hands",
+  "hook": "Six months of finger training. No hands.",
+  "caption": "The bat hang is a double toe hook, not a magic trick. Losing it can mean a headfirst fall. This is a breakdown, not a challenge. Learn with a qualified climbing coach and proper fall protection.\n\n#Bouldering #BatHang #ToeHook #ClimbingTechnique #CruxLab",
+  "beats": [
+    {
+      "narration": "You've spent six months trying to get stronger fingers. Turns out you could've used your fucking toes.",
+      "shotHint": "You hang upside down from two orange toe hooks, with both hands off the wall.",
+      "visual": {
+        "camera": "hang"
+      }
+    },
+    {
+      "narration": "That's a bat hang. And no, your shoes aren't glued on.",
+      "shotHint": "Follow the two free hands up to the feet on the overhang.",
+      "visual": {
+        "camera": "hands"
+      }
+    },
+    {
+      "narration": "Look at the lip of that hold. It catches the tops of both shoes, just behind your toes.",
+      "shotHint": "Side close-up of a wide incut lip under the toe boxes.",
+      "visual": {
+        "camera": "lip"
+      }
+    },
+    {
+      "narration": "Your toes pull back toward your shins. Your legs stay tight. That tension keeps both hooks engaged.",
+      "shotHint": "Highlight the shoe tops and trace the tension through both legs.",
+      "visual": {
+        "camera": "tension"
+      }
+    },
+    {
+      "narration": "With both toe hooks secure, you can take your hands completely off the wall.",
+      "shotHint": "Both shoes stay hooked as the climber opens both arms.",
+      "visual": {
+        "camera": "free"
+      }
+    },
+    {
+      "narration": "If those hooks slip, you're going down headfirst. Learn this one with a qualified coach and proper fall protection.",
+      "shotHint": "Cut from the hooks to the head, then show the whole inverted position and the coaching warning.",
+      "visual": {
+        "camera": "risk"
+      }
+    },
+    {
+      "narration": "Follow for more tips.",
+      "shotHint": "Pull back to the complete bat hang.",
+      "visual": {
+        "camera": "end"
+      }
+    }
+  ]
+}

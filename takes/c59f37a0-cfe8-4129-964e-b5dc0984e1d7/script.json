@@ -1,0 +1,89 @@
+{
+  "title": "One Toe Can Cost You Your Pickleball Serve",
+  "hook": "Foot fault?",
+  "caption": "Freeze the serve at paddle contact, not after the follow-through. At least one foot must be grounded behind the baseline. Neither foot can touch the court, the baseline, or the ground outside the sideline and centerline extensions.\n\n#Pickleball #PickleballRules #FootFault #PaddleIQ",
+  "niche": "pickleball",
+  "beats": [
+    {
+      "shotHint": "The toe of a yellow shoe is planted on the white baseline.",
+      "narration": "Your opponent just called a foot fault.",
+      "visual": {
+        "camera": "court",
+        "shot": "foot",
+        "heading": "Foot fault?"
+      }
+    },
+    {
+      "shotHint": "You inspect your feet after the serve and protest.",
+      "narration": "You look down. Both feet are behind the line. You tell him to get his eyes checked.",
+      "visual": {
+        "camera": "court",
+        "shot": "protest",
+        "heading": "After the serve"
+      }
+    },
+    {
+      "shotHint": "Rewind to the moment the ball leaves your paddle.",
+      "narration": "Let's rewind that. Right there. That's when your paddle hits the ball.",
+      "visual": {
+        "camera": "court",
+        "shot": "serve",
+        "heading": "At contact"
+      }
+    },
+    {
+      "shotHint": "Zoom to the front edge of your shoe on the paint.",
+      "narration": "And that little yellow bastard is your toe.",
+      "visual": {
+        "camera": "court",
+        "shot": "foot",
+        "heading": "On the line"
+      }
+    },
+    {
+      "shotHint": "Show the rear foot grounded behind the baseline.",
+      "narration": "At contact, at least one foot has to be on the ground behind the baseline.",
+      "visual": {
+        "camera": "court",
+        "shot": "ready",
+        "heading": "One foot down"
+      }
+    },
+    {
+      "shotHint": "Highlight the illegal contact between the toe and the baseline.",
+      "narration": "Neither foot can touch the line or the court.",
+      "visual": {
+        "camera": "court",
+        "shot": "foot",
+        "heading": "Fault"
+      }
+    },
+    {
+      "shotHint": "Move back before the serve and step in only after contact.",
+      "narration": "Give yourself a little room. Hit the ball, then step in. Perfectly legal.",
+      "visual": {
+        "camera": "court",
+        "shot": "serve",
+        "heading": "Hit first"
+      }
+    },
+    {
+      "shotHint": "Cut from your muttering mouth to the opponent across the net.",
+      "narration": "Turns out your opponent can see just fine. Unfortunately, he can also read lips.",
+      "visual": {
+        "camera": "court",
+        "shot": "protest",
+        "heading": "Caught"
+      }
+    },
+    {
+      "shotHint": "Paddle IQ tosses the ball, catches it and winks.",
+      "narration": "Follow for more pickleball tips.",
+      "visual": {
+        "camera": "court",
+        "shot": "follow",
+        "heading": "Follow for more"
+      }
+    }
+  ]
+}

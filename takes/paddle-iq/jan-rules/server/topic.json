@@ -1,0 +1,7 @@
+{
+  "slug": "late-wrong-server-2027",
+  "mistake": "Stopping the rally for a wrong server after the return is hit.",
+  "fix": "Check the server and score before every serve and speak up before the return.",
+  "why": "From January 1, 2027, stopping play for a wrong server or a missing score after the return is a fault on the player who stopped it.",
+  "source": "https://usapickleball.org/wp-content/uploads/usa-pickleball-official-rulebook-2027.pdf"
+}

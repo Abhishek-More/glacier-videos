@@ -1,0 +1,64 @@
+{
+  "niche": "bouldering",
+  "title": "Why Your Dyno Sends You Away From the Wall",
+  "hook": "You jumped high enough. Look where you landed.",
+  "caption": "Enough height, wrong direction. On a small dyno to a positive hold, drive through your feet and use the starting holds to guide your hips toward the target. Start low with a clear landing.\n\n#Bouldering #Dyno #ClimbingTips #CruxLab",
+  "beats": [
+    {
+      "narration": "You just jumped six feet up a wall. Unfortunately, you also jumped three feet away from it.",
+      "shotHint": "Your airborne glove is level with the orange jug, but a huge gap separates you from the wall.",
+      "visual": {
+        "camera": "miss"
+      }
+    },
+    {
+      "narration": "So you try jumping harder. Congratulations. You're now in the next fucking postcode.",
+      "shotHint": "Replay the same jump from the side, with your hips drifting even farther out.",
+      "visual": {
+        "camera": "again"
+      }
+    },
+    {
+      "narration": "Freeze it. Your hand's high enough. Look where your hips went.",
+      "shotHint": "Compare hand height to the jug and trace the outward arc of the hips.",
+      "visual": {
+        "camera": "compare"
+      }
+    },
+    {
+      "narration": "Try a small dyno, low down, with a clear landing. Bend your knees.",
+      "shotHint": "Show both shoes planted and hips loading for a shorter move.",
+      "visual": {
+        "camera": "set"
+      }
+    },
+    {
+      "narration": "Push through your feet. Use the starting holds to guide your hips toward the target before you let go.",
+      "shotHint": "Watch the knees extend and the hips move inward before both hands leave.",
+      "visual": {
+        "camera": "drive"
+      }
+    },
+    {
+      "narration": "Now reach as you rise. Catch the jug with both hands. Let your elbows soften.",
+      "shotHint": "Both gloves land on the jug and absorb the catch.",
+      "visual": {
+        "camera": "catch"
+      }
+    },
+    {
+      "narration": "Same legs. Same wall. And this time you can walk home instead of taking the bus.",
+      "shotHint": "Replay the successful jump at speed and settle into the swing.",
+      "visual": {
+        "camera": "replay"
+      }
+    },
+    {
+      "narration": "Follow for more tips.",
+      "shotHint": "Finish on the catch.",
+      "visual": {
+        "camera": "end"
+      }
+    }
+  ]
+}

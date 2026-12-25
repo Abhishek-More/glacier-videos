@@ -1,0 +1,64 @@
+{
+  "niche": "bouldering",
+  "title": "How Climbers Hold On With Their Heel",
+  "hook": "That's a heel. It's holding you up.",
+  "caption": "A heel hook only works if you pull on it. Set the back of your heel, drag it toward you and keep pulling while you reach. Ease into it and stop if your knee or hamstring hurts.\n\n#Bouldering #ClimbingTips #HeelHook #CruxLab",
+  "beats": [
+    {
+      "shotHint": "The heel of one shoe is hooked over a hold up beside the hand on a steep wall.",
+      "narration": "Your heel is up by your hand. And it's helping hold you on this wall.",
+      "visual": {
+        "camera": "heel"
+      }
+    },
+    {
+      "shotHint": "The heel pops off the hold and the leg drops as the body swings.",
+      "narration": "You've tried this before. You threw your foot up there, you reached, and your fucking heel popped off.",
+      "visual": {
+        "camera": "pop"
+      }
+    },
+    {
+      "shotHint": "Close on a slack leg with the heel only resting on the hold.",
+      "narration": "That's because you were just resting it there. A heel hook only works if you pull on it.",
+      "visual": {
+        "camera": "rest"
+      }
+    },
+    {
+      "shotHint": "The back of the heel settles into the hold with the toe pointing away.",
+      "narration": "Find the part of the hold that catches the back of your heel. Set it there, with your toes pointing away from you.",
+      "visual": {
+        "camera": "set"
+      }
+    },
+    {
+      "shotHint": "The knee bends and the hips are drawn toward the wall.",
+      "narration": "Now drag your heel toward your ass, like you're doing a leg curl. That's your hamstring working.",
+      "visual": {
+        "camera": "drag"
+      }
+    },
+    {
+      "shotHint": "The hips move in and the arms lengthen.",
+      "narration": "It pulls your hips in, and takes some of the weight off your arms.",
+      "visual": {
+        "camera": "hips"
+      }
+    },
+    {
+      "shotHint": "The hand reaches the next hold while the heel stays hooked.",
+      "narration": "Keep pulling with that heel until you've got the next hold.",
+      "visual": {
+        "camera": "reach"
+      }
+    },
+    {
+      "shotHint": "Hold the balanced final position with a small settling movement.",
+      "narration": "Follow for more tips.",
+      "visual": {
+        "camera": "end"
+      }
+    }
+  ]
+}

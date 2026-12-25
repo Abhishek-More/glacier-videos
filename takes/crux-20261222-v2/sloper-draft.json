@@ -1,0 +1,14 @@
+{
+  "niche": "bouldering",
+  "title": "Why You Slip When You Try to Match a Sloper",
+  "hook": "You can hold this sloper with one hand. So why do you fall off when you try to use two?",
+  "caption": "Watch your hips as you reach to match. On this horizontal sloper, keep your feet weighted and your hips under the hold so you can pull down instead of out.\n\n#Bouldering #Slopers #ClimbingTips #CruxLab",
+  "beats": [
+    {"narration":"You can hold this sloper with one hand. So why do you fall off when you try to use two?","shotHint":"Two side-by-side climbers on the same rounded hold: one hangs from a single hand, the other is already peeling off mid-match.","visual":{"camera":"compare"}},
+    {"narration":"Watch your left hand. It starts sliding before your right hand even gets there.","shotHint":"Slow the reach and freeze the first glove slipping while the second is still in the air.","visual":{"camera":"slide"}},
+    {"narration":"Now watch your hips. As you reach across, they swing away from the wall. That pulls your hand out and over the curve.","shotHint":"From the side, trace the hips swinging outward and the left glove rolling over the rounded surface.","visual":{"camera":"out"}},
+    {"narration":"Try it again. Lay your left hand flat across the top. Keep pushing through your feet and lower your hips directly underneath that hand.","shotHint":"Plant the left palm on the upper slope. Both shoes stay weighted as the hips settle underneath the hand.","visual":{"camera":"sink"}},
+    {"narration":"Now bring your right hand across. This time, you're still pulling straight down as you reach.","shotHint":"Replay the match from the same angle, with a vertical arrow below the left glove and both feet still on.","visual":{"camera":"hold"}},
+    {"narration":"Follow for more tips.","shotHint":"Hold on both hands matched on the sloper.","visual":{"camera":"end"}}
+  ]
+}

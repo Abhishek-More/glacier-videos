@@ -1,0 +1,80 @@
+{
+  "niche": "pickleball",
+  "title": "Your Hat Can Lose You a Pickleball Point",
+  "hook": "Pickleball just changed this rule without telling anyone.",
+  "caption": "Hit a volley and your hat falls in the kitchen? That's a fault. The January 1 rulebook now spells it out: it counts even after it leaves you. 2027 USA Pickleball rule 11.A.1.\n\n#Pickleball #PickleballRules #PickleballTips #PaddleIQ",
+  "beats": [
+    {
+      "shotHint": "Both your shoes are behind the white line and your cap is lying in the teal kitchen in front of them.",
+      "narration": "Pickleball just changed this rule without telling anyone. You hit a perfect volley. Both of your feet are behind the line. Your hat isn't.",
+      "visual": {
+        "camera": "court",
+        "shot": "volley",
+        "heading": "Your hat?"
+      }
+    },
+    {
+      "shotHint": "Replay: the swing whips the cap off your head and it tumbles into the kitchen.",
+      "narration": "You swung so hard it flew off your head, and it landed in the kitchen.",
+      "visual": {
+        "camera": "court",
+        "shot": "drop",
+        "heading": "There it goes"
+      }
+    },
+    {
+      "shotHint": "The opponent points at the cap and you stare at him.",
+      "narration": "Your opponent is pointing at it. You think he's being an asshole. He's right. That's a fault.",
+      "visual": {
+        "camera": "court",
+        "shot": "protest",
+        "heading": "He's right"
+      }
+    },
+    {
+      "shotHint": "Close on the cap, then the paddle in your hand, then your partner beside you.",
+      "narration": "When you volley, whatever's touching you counts too. Your hat. Your paddle. Even your partner.",
+      "visual": {
+        "camera": "court",
+        "shot": "body",
+        "heading": "All of it counts"
+      }
+    },
+    {
+      "shotHint": "The cap leaves your head, drops through the air and lands past the line.",
+      "narration": "And the new January rulebook spells it out. It still counts after it falls off you.",
+      "visual": {
+        "camera": "court",
+        "shot": "line",
+        "heading": "Even after it falls"
+      }
+    },
+    {
+      "shotHint": "You tug the cap down, grip the paddle and volley again. The cap stays on.",
+      "narration": "So tighten your hat before you play. Keep a firm grip when you volley near that line.",
+      "visual": {
+        "camera": "court",
+        "shot": "ready",
+        "heading": "Tighten it"
+      }
+    },
+    {
+      "shotHint": "The ball bounces first, then you hit it from the kitchen line.",
+      "narration": "If the ball bounces before you hit it, you're fine. This one's only for volleys.",
+      "visual": {
+        "camera": "court",
+        "shot": "bounce",
+        "heading": "Bounce? No problem"
+      }
+    },
+    {
+      "shotHint": "Toss the ball and wink.",
+      "narration": "Follow for more pickleball tips.",
+      "visual": {
+        "camera": "court",
+        "shot": "follow",
+        "heading": "Follow for more"
+      }
+    }
+  ]
+}

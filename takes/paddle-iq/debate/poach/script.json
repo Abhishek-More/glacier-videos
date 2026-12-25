@@ -1,0 +1,33 @@
+{
+  "niche": "pickleball",
+  "title": "Let Your Partner Steal Your Ball",
+  "hook": "Your partner stole your ball. Good.",
+  "caption": "When your partner crosses to poach, slide behind them and cover the side they left. When does a good poacher turn into a ball hog?\n\n#Pickleball #Doubles #Poaching #PaddleIQ",
+  "beats": [
+    {
+      "shotHint": "Your partner cuts right in front of you and hits the ball inches from your paddle. You stare at him.",
+      "narration": "Your partner keeps stealing your ball. Let them.",
+      "visual": { "camera": "court", "shot": "reach", "heading": "That was yours" }
+    },
+    {
+      "shotHint": "Replay from above: your partner is already stepping toward the net while you're flat-footed.",
+      "narration": "If they're already moving forward, they've usually got the better shot.",
+      "visual": { "camera": "court", "shot": "volley", "heading": "Moving forward" }
+    },
+    {
+      "shotHint": "The side your partner left lights up. A green arrow shows you sliding behind him to fill it.",
+      "narration": "Your job is the space they just left. Slide behind them and cover it.",
+      "visual": { "camera": "court", "shot": "ready", "heading": "Cover their side" }
+    },
+    {
+      "shotHint": "Rewind. This time you stand still, arms out, as the ball lands in the empty red half.",
+      "narration": "Stand there sulking, and the next ball goes right through the fucking gap.",
+      "visual": { "camera": "court", "shot": "miss", "heading": "Wide open" }
+    },
+    {
+      "shotHint": "Your partner reaches across you for an easy ball already on your paddle. You turn to the camera.",
+      "narration": "So when does your partner go from poacher to ball hog?",
+      "visual": { "camera": "court", "shot": "protest", "heading": "Poacher or hog?" }
+    }
+  ]
+}

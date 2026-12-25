@@ -1,0 +1,80 @@
+{
+  "niche": "pickleball",
+  "title": "You Were Right About the Wrong Server. You Still Lost.",
+  "hook": "Pickleball just changed this rule without telling anyone.",
+  "caption": "Starting January 1, you have to stop play for a wrong server before the return is hit. Stop it later and it's your fault, even if you're right. Same if nobody called the score. 2027 USA Pickleball rules 5.C.1.d and 6.G.\n\n#Pickleball #PickleballRules #PickleballTips #PaddleIQ",
+  "beats": [
+    {
+      "shotHint": "Your free hand is up like a stop sign while the ball is still in the air mid rally.",
+      "narration": "Pickleball just changed this rule without telling anyone. You just put your hand up and stopped the rally. The wrong guy served.",
+      "visual": {
+        "camera": "court",
+        "shot": "hand",
+        "heading": "Wrong server!"
+      }
+    },
+    {
+      "shotHint": "The opponents shrug, then celebrate the point.",
+      "narration": "You're right about that. You still lost the point.",
+      "visual": {
+        "camera": "court",
+        "shot": "winner",
+        "heading": "You lost it"
+      }
+    },
+    {
+      "shotHint": "Rewind: he serves, you return, then a fast montage of your next shots.",
+      "narration": "Look at when you said it. He served. You hit the return. You hit six more shots.",
+      "visual": {
+        "camera": "court",
+        "shot": "return",
+        "heading": "Rewind"
+      }
+    },
+    {
+      "shotHint": "You stretch for a ball, off balance, then turn to look at the server.",
+      "narration": "Then you started losing, and suddenly you remembered whose damn serve it was.",
+      "visual": {
+        "camera": "court",
+        "shot": "reach",
+        "heading": "Convenient"
+      }
+    },
+    {
+      "shotHint": "Freeze on the ball just before your paddle meets the return, then your hand going up after it.",
+      "narration": "Starting January first, you have to stop play before the return is hit. After that, stopping the rally is a fault on you, even if you're right.",
+      "visual": {
+        "camera": "court",
+        "shot": "foot",
+        "heading": "Before the return"
+      }
+    },
+    {
+      "shotHint": "The serve comes, your hand goes up before you hit it, and the server resets.",
+      "narration": "Same thing if nobody called the score. Speak up before the return, and you replay it.",
+      "visual": {
+        "camera": "court",
+        "shot": "reset",
+        "heading": "No score called?"
+      }
+    },
+    {
+      "shotHint": "Before the serve you look from the server to your partner, then settle in, ready.",
+      "narration": "So check before every serve. Who's serving? What's the score? If it's wrong, say so right away. Once you hit that return, keep playing.",
+      "visual": {
+        "camera": "court",
+        "shot": "ready",
+        "heading": "Check first"
+      }
+    },
+    {
+      "shotHint": "Toss the ball and wink.",
+      "narration": "Follow for more pickleball tips.",
+      "visual": {
+        "camera": "court",
+        "shot": "follow",
+        "heading": "Follow for more"
+      }
+    }
+  ]
+}

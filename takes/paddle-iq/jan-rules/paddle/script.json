@@ -1,0 +1,80 @@
+{
+  "niche": "pickleball",
+  "title": "Can You Pick Up Your Partner's Paddle Mid Rally?",
+  "hook": "Pickleball just changed this rule without telling anyone.",
+  "caption": "Starting January 1, you can grab your partner's dropped paddle and hand it back mid rally. Just don't hit the ball while you're holding both. 2027 USA Pickleball rule 12.A.\n\n#Pickleball #PickleballRules #PickleballTips #PaddleIQ",
+  "beats": [
+    {
+      "shotHint": "You hold a paddle in each hand, your partner has none, and the ball is flying at you.",
+      "narration": "Pickleball just changed this rule without telling anyone. You're holding two paddles. Your partner's holding none. And the ball is coming straight at you.",
+      "visual": {
+        "camera": "court",
+        "shot": "ready",
+        "heading": "Two paddles?"
+      }
+    },
+    {
+      "shotHint": "The partner's paddle flies out of his hand and skids. You bend and pick it up.",
+      "narration": "His paddle just flew out of his sweaty fucking hand. You picked it up, because you're nice.",
+      "visual": {
+        "camera": "court",
+        "shot": "drop",
+        "heading": "Butterfingers"
+      }
+    },
+    {
+      "shotHint": "You hold the paddle out and your partner takes it.",
+      "narration": "Starting January first, that part is allowed. You can grab your partner's paddle in the middle of a rally and give it back.",
+      "visual": {
+        "camera": "court",
+        "shot": "reset",
+        "heading": "Allowed"
+      }
+    },
+    {
+      "shotHint": "You hit the ball with a paddle in each hand and the opponent points.",
+      "narration": "But you can't hit the ball while you're holding both. That's a fault.",
+      "visual": {
+        "camera": "court",
+        "shot": "protest",
+        "heading": "One at a time"
+      }
+    },
+    {
+      "shotHint": "Two paddles side by side, yours and his.",
+      "narration": "You can't keep his and play with that one, either.",
+      "visual": {
+        "camera": "court",
+        "shot": "hand",
+        "heading": "No swapping"
+      }
+    },
+    {
+      "shotHint": "A quick hand-off, then the spare paddle dropping behind you, well back from the kitchen line.",
+      "narration": "So hand it over fast. No time? Drop the extra one behind you, away from the kitchen.",
+      "visual": {
+        "camera": "court",
+        "shot": "rush",
+        "heading": "Hand it over"
+      }
+    },
+    {
+      "shotHint": "With one paddle in hand, you hit a clean drive.",
+      "narration": "Get down to one paddle. Then swing.",
+      "visual": {
+        "camera": "court",
+        "shot": "winner",
+        "heading": "One paddle"
+      }
+    },
+    {
+      "shotHint": "Toss the ball and wink.",
+      "narration": "Follow for more pickleball tips.",
+      "visual": {
+        "camera": "court",
+        "shot": "follow",
+        "heading": "Follow for more"
+      }
+    }
+  ]
+}

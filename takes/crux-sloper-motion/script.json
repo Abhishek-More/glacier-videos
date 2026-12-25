@@ -1,0 +1,71 @@
+{
+  "niche": "bouldering",
+  "title": "What Is a Sloper? Why You Slip When You Add a Second Hand",
+  "hook": "You add a second hand and somehow you’re on the floor.",
+  "caption": "A sloper is a rounded climbing hold with no easy edge to grip. On this one, keep your feet weighted and your hips under your hand so you pull down instead of out.\n\n#Bouldering #Slopers #ClimbingTips #CruxLab",
+  "beats": [
+    {
+      "narration": "You’re hanging on with one hand. You add a second one, and somehow you’re on the floor.",
+      "shotHint": "A hand skates off a round orange hold mid-match. Both shoes peel and Pip drops onto the mat.",
+      "visual": {
+        "camera": "miss"
+      }
+    },
+    {
+      "narration": "See that big, rounded hold? That’s a sloper.",
+      "shotHint": "Show the rounded orange hold in profile and trace the curved top.",
+      "visual": {
+        "camera": "dome"
+      }
+    },
+    {
+      "narration": "There’s no edge to curl your fingers over. What keeps you on it is friction between your skin and the hold.",
+      "shotHint": "Show the glove lying across the curved top and highlight the contact patch.",
+      "visual": {
+        "camera": "patch"
+      }
+    },
+    {
+      "narration": "Watch your hips. As you reach across, they swing away from the wall.",
+      "shotHint": "Follow the hips from the side as the free arm reaches across.",
+      "visual": {
+        "camera": "out"
+      }
+    },
+    {
+      "narration": "Now you’re pulling out, and your hand slides right over the curve.",
+      "shotHint": "Slow the loaded hand rolling over the lip and freeze the slip.",
+      "visual": {
+        "camera": "slide"
+      }
+    },
+    {
+      "narration": "Try it again. Lay your hand flat across the top.",
+      "shotHint": "Place the first glove on top of the sloper.",
+      "visual": {
+        "camera": "palm"
+      }
+    },
+    {
+      "narration": "Keep pushing through your feet and lower your hips under that hand.",
+      "shotHint": "Both shoes stay on as the hips settle under the left hand.",
+      "visual": {
+        "camera": "sink"
+      }
+    },
+    {
+      "narration": "Now bring your other hand over. This time, you’re still pulling down instead of out.",
+      "shotHint": "The right hand joins the left without either shoe moving. Mark the downward pull.",
+      "visual": {
+        "camera": "pair"
+      }
+    },
+    {
+      "narration": "Follow for more tips.",
+      "shotHint": "Hold on the secure two-hand match.",
+      "visual": {
+        "camera": "end"
+      }
+    }
+  ]
+}

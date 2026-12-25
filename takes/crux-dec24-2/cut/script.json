@@ -1,0 +1,64 @@
+{
+  "niche": "bouldering",
+  "title": "Why Your Feet Keep Swinging Off Steep Climbs",
+  "hook": "One reach. Both feet gone.",
+  "caption": "Feet keep cutting loose on steep walls? Pull with your toes, bring your hips in and keep that tension on while you reach.\n\n#Bouldering #ClimbingTips #CruxLab",
+  "beats": [
+    {
+      "shotHint": "Both shoes are in mid-air swinging away from a steep wall while the hands hold on.",
+      "narration": "You reach for one hold, and both of your feet fly off the wall.",
+      "visual": {
+        "camera": "fly"
+      }
+    },
+    {
+      "shotHint": "The body swings back and forth under two locked hands.",
+      "narration": "Now you're swinging around like a damn chandelier. And your arms are holding all of you.",
+      "visual": {
+        "camera": "swing"
+      }
+    },
+    {
+      "shotHint": "From the side, show the wall leaning over the climber and the hips sagging away.",
+      "narration": "Climbers call this cutting loose. The wall leans over you, so your hips want to drop away from it.",
+      "visual": {
+        "camera": "steep"
+      }
+    },
+    {
+      "shotHint": "Close on relaxed shoes peeling off the footholds.",
+      "narration": "When your hips drop, your feet stop pressing. Then you reach, and your shoes slide right off.",
+      "visual": {
+        "camera": "peel"
+      }
+    },
+    {
+      "shotHint": "Reset with toes on the holds and heels low, pulling inward.",
+      "narration": "So go back. Put your toes on, then pull with them, like you're trying to drag that hold toward you.",
+      "visual": {
+        "camera": "toes"
+      }
+    },
+    {
+      "shotHint": "The hips draw in toward the wall and the body tightens.",
+      "narration": "Squeeze your stomach. Bring your hips in close to the wall.",
+      "visual": {
+        "camera": "hips"
+      }
+    },
+    {
+      "shotHint": "The hand reaches the next hold while both shoes stay planted.",
+      "narration": "Keep pulling with your toes the whole time you reach. This time, your feet stay on.",
+      "visual": {
+        "camera": "reach"
+      }
+    },
+    {
+      "shotHint": "Hold the balanced final position with a small settling movement.",
+      "narration": "Follow for more tips.",
+      "visual": {
+        "camera": "end"
+      }
+    }
+  ]
+}

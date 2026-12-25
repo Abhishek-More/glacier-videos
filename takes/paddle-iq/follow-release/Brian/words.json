@@ -1,0 +1,30 @@
+{
+  "duration": 2,
+  "words": [
+    {
+      "text": "Follow",
+      "start": 0,
+      "end": 0.4
+    },
+    {
+      "text": "for",
+      "start": 0.48,
+      "end": 0.56
+    },
+    {
+      "text": "more",
+      "start": 0.64,
+      "end": 0.8
+    },
+    {
+      "text": "pickleball",
+      "start": 0.88,
+      "end": 1.36
+    },
+    {
+      "text": "tips.",
+      "start": 1.44,
+      "end": 2
+    }
+  ]
+}

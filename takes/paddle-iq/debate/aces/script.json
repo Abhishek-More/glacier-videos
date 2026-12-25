@@ -1,0 +1,33 @@
+{
+  "niche": "pickleball",
+  "title": "Stop Going for Aces in Pickleball",
+  "hook": "You're not going to agree with this.",
+  "caption": "A missed serve can't win you anything. Take some pace off, aim deep and leave a few feet of room. How many aces do you really hit in a game?\n\n#Pickleball #PickleballServe #PickleballTips #PaddleIQ",
+  "beats": [
+    {
+      "shotHint": "Your serve lands a foot past the baseline. The returner watches it go with his paddle hanging at his side.",
+      "narration": "You're not going to agree with this. Your big serve is costing you points.",
+      "visual": { "camera": "court", "shot": "long", "heading": "Big serve" }
+    },
+    {
+      "shotHint": "You're frozen in a huge follow-through while all three other players stand relaxed.",
+      "narration": "Miss it, and you lose the rally before anybody else does a damn thing.",
+      "visual": { "camera": "court", "shot": "protest", "heading": "Rally over" }
+    },
+    {
+      "shotHint": "Same serve with a smaller swing. A green arc lands deep with a clear gap before the baseline.",
+      "narration": "Take some pace off. Aim deep, with a few feet to spare.",
+      "visual": { "camera": "court", "shot": "serve", "heading": "Deep, with room" }
+    },
+    {
+      "shotHint": "The returner backs up behind the baseline. His return lands short and you step into it.",
+      "narration": "Deep pushes them back, and that can set up an easier third shot.",
+      "visual": { "camera": "court", "shot": "return", "heading": "Push them back" }
+    },
+    {
+      "shotHint": "Hold on you at the baseline, ball in hand, the red miss and green deep serve both drawn on court.",
+      "narration": "How many aces do you really hit in a game?",
+      "visual": { "camera": "court", "shot": "ready", "heading": "Be honest" }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "niche": "pickleball",
+  "title": "Can You Jump the Kitchen? The Erne Explained",
+  "hook": "Legal or fault?",
+  "caption": "You volley over the kitchen and land outside the sideline. What’s your call? Watch both shoes on the replay.\n\n#Pickleball #Erne #PickleballTips #PickleballRules #PaddleIQ",
+  "beats": [
+    {
+      "narration": "You just jumped over the kitchen and absolutely demolished your opponent.",
+      "shotHint": "Volley above the kitchen corner with the trailing shoe circled.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "Naturally, he's pissed. He's pointing at the kitchen. He's explaining the rules. He's getting quite emotional.",
+      "shotHint": "The opponent throws up both hands and points at the kitchen.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "There's just one small problem. You never touched it.",
+      "shotHint": "Follow both feet back over the corner in slow motion.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "This is called an Erne.",
+      "shotHint": "Name the Erne as the player jumps.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "When your opponent dinks down the sideline,",
+      "shotHint": "Follow a dink down the sideline.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "you jump diagonally from behind the kitchen line, clear the corner and land outside the sideline.",
+      "shotHint": "Trace takeoff, the diagonal path and the landing outside the sideline.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "Let the whole ball cross the net. Hit it first. Then follow through. Don't touch the net. Perfectly legal.",
+      "shotHint": "Show the ball crossing the plane, paddle contact and clearance from the net.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "Your opponent is now on page thirty of the fucking rulebook.",
+      "shotHint": "The opponent flips open the rulebook to page thirty.",
+      "visual": {
+        "camera": "court"
+      }
+    },
+    {
+      "narration": "Follow for more pickleball tips.",
+      "shotHint": "Paddle IQ tosses the ball, catches it and winks.",
+      "visual": {
+        "camera": "court"
+      }
+    }
+  ]
+}

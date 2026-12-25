@@ -1,0 +1,43 @@
+{
+  "niche": "bouldering",
+  "title": "Is Skipping a Hold Cheating in Bouldering?",
+  "hook": "You skipped the hardest hold.",
+  "caption": "The color tells you which holds you can use. It doesn't say you have to use all of them. Smart climbing, or dodging the whole point?\n\n#Bouldering #ClimbingTips #Dyno #CruxLab",
+  "beats": [
+    {
+      "shotHint": "The climber flies up past a tiny orange hold without touching it.",
+      "narration": "You just jumped past the hardest hold on the wall. Your friend calls that cheating.",
+      "visual": {
+        "camera": "fly"
+      }
+    },
+    {
+      "shotHint": "The orange holds are marked one by one, with the tiny one left alone.",
+      "narration": "Your friend is wrong. The color shows you which holds you can use. It doesn't say you have to use every damn one.",
+      "visual": {
+        "camera": "color"
+      }
+    },
+    {
+      "shotHint": "Knees bend deep, legs push and the hips rise close to the wall.",
+      "narration": "So sink down, and push with your legs. Keep your hips close to the wall. Then grab.",
+      "visual": {
+        "camera": "sink"
+      }
+    },
+    {
+      "shotHint": "A full speed replay from the start holds to the finish.",
+      "narration": "Same start. Same finish. One less shitty hold.",
+      "visual": {
+        "camera": "replay"
+      }
+    },
+    {
+      "shotHint": "The climber hangs from the finish with the untouched hold below.",
+      "narration": "So are you climbing smart, or did you dodge the whole point?",
+      "visual": {
+        "camera": "end"
+      }
+    }
+  ]
+}
