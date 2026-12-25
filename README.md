@@ -18,7 +18,7 @@ Copy the closest recent take in `takes/` and write its `script.json`. Then, in b
 
 ```sh
 source tools/lib.sh
-T=takes/crux-dec25/dab
+T=takes/crux-dec26/tag
 pnpm voice $T                          # uses ElevenLabs credits
 bake $T proof && board $T              # quick look: board.jpg
 rm -rf $T/frames

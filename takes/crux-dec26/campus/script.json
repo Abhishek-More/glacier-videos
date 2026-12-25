@@ -1,0 +1,43 @@
+{
+  "niche": "bouldering",
+  "title": "Is Campusing Easy Climbs Good Training or Showing Off?",
+  "hook": "Your feet are just hanging there.",
+  "caption": "Your legs are a lot stronger than your arms. Put your toes on, push down and let your arms steer. Is skipping the footholds good training, or just showing off?\n\n#Bouldering #ClimbingTips #Footwork #CruxLab",
+  "beats": [
+    {
+      "shotHint": "The climber goes hand over hand up the wall with both legs dangling.",
+      "narration": "Your feet haven't touched the wall in four moves. Everybody's impressed. Mostly you.",
+      "visual": {
+        "camera": "dangle"
+      }
+    },
+    {
+      "shotHint": "Empty footholds sit right beside the swinging shoes.",
+      "narration": "But there are footholds right fucking there. Your legs are a lot stronger than your arms, and you left them hanging.",
+      "visual": {
+        "camera": "holds"
+      }
+    },
+    {
+      "shotHint": "Toes press onto the footholds and the legs lift the body.",
+      "narration": "So put your toes on. Push down through them, and let your arms steer.",
+      "visual": {
+        "camera": "toes"
+      }
+    },
+    {
+      "shotHint": "The climber moves up smoothly with both feet working.",
+      "narration": "Same climb. Way less work.",
+      "visual": {
+        "camera": "smooth"
+      }
+    },
+    {
+      "shotHint": "Back to dangling from both hands, looking at the camera side.",
+      "narration": "So was that good training, or were you just showing off?",
+      "visual": {
+        "camera": "end"
+      }
+    }
+  ]
+}
