@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import { Script } from '../lib/script.ts';
 import { narrate } from '../lib/voice.ts';
 
-const SPEED = 1.1;
+const SPEED = 1.15;
 const SIGNOFF = 'Follow for more pickleball tips.'; // Already recorded in takes/paddle-iq/follow-release.
 
 for (const dir of process.argv.slice(2)) {
