@@ -28,4 +28,4 @@ finish $T encode && verify $T && sheet $T
 
 Upload the finished `video.mp4` in Glacier's Compose page.
 
-Frames and finished MP4s are not in git. Pickleball takes that end on the shared sign-off also need the frames from `takes/paddle-iq/rules-24/outro/Follow.blend`.
+Frames and finished MP4s are not in git. For Paddle IQ, start from `takes/paddle-iq/debate`: `common.py` has the court, players and ball helpers, and the takes have no spoken sign-off. Older takes that end on the shared sign-off also need the frames from `takes/paddle-iq/rules-24/outro/Follow.blend`.

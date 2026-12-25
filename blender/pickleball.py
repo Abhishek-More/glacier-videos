@@ -317,7 +317,7 @@ def check_take(scene, tracks):
             if key not in flights:
                 flights[key] = Flight(*launch)
             expected, _, _, rotation = flights[key].at(seconds)
-            if (position - expected).length > .001 or abs(rotation.dot(ball.rotation_quaternion)) < .99999:
+            if (position - expected).length > .001 or abs(rotation.normalized().dot(ball.rotation_quaternion.normalized())) < .99999:
                 raise ValueError(f'Frame {frame}: ball left its flight path')
         elif (position - scene.objects[seconds].matrix_world.translation - Z * .093).length > .001:
             raise ValueError(f'Frame {frame}: ball left the presenting hand')

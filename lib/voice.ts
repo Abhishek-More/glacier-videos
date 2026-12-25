@@ -19,7 +19,7 @@ export type Meter = (usage: { provider: 'elevenlabs' | 'kokoro'; model: string |
 async function elevenLabs(text: string, pcm: string, meter?: Meter) {
   const key = process.env.ELEVENLABS_API_KEY?.trim();
   if (!key) throw new Error('Set ELEVENLABS_API_KEY in .env');
-  const voice = process.env.ELEVENLABS_VOICE_ID || 'JBFqnCBsd6RMkjVDRZzb'; // George
+  const voice = process.env.ELEVENLABS_VOICE_ID || 'nPczCjzI2devNBz1zQrb'; // Brian, the voice of both channels
   const model = process.env.ELEVENLABS_MODEL_ID || 'eleven_v4';
   console.log('voice: ElevenLabs', model, voice);
   const response = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${encodeURIComponent(voice)}/with-timestamps?output_format=pcm_24000`, {
