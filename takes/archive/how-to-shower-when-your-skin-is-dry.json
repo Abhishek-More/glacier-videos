@@ -1,0 +1,70 @@
+{
+  "hook": "You’re scratching through the towel.",
+  "beats": [
+    {
+      "visual": {
+        "step": 2,
+        "camera": "hot-shower",
+        "heading": "Notice the itch"
+      },
+      "shotHint": "Apricot slides onto a bath mat wrapped in a towel. Its face turns worried and its paw scratches as itch zigzags appear.",
+      "narration": "You’ve barely landed on the bath mat and you’re already scratching through a perfectly good towel."
+    },
+    {
+      "visual": {
+        "step": 1,
+        "camera": "hot-shower",
+        "heading": "Check the clock"
+      },
+      "shotHint": "Apricot hugs itself under a steamy shower of hot orange water. Steam clouds puff up and a little clock spins round and round.",
+      "narration": "You figured dry skin could use a little more time in the water."
+    },
+    {
+      "visual": {
+        "step": 3,
+        "camera": "hot-shower",
+        "heading": "Watch the heat"
+      },
+      "shotHint": "A thermometer climbs and a clock ticks as a smiling skin tile frowns. Water drops float off it and dry flakes curl up.",
+      "narration": "Unfortunately, long, hot showers can wash away the natural oils that help your skin hold on to moisture."
+    },
+    {
+      "visual": {
+        "step": 4,
+        "camera": "hot-shower",
+        "heading": "Turn it down"
+      },
+      "shotHint": "A shower dial turns from red hot to warm peach. A timer lights a five to ten minute wedge and its hand stops inside it.",
+      "narration": "Turn the dial back to warm and give yourself five to ten minutes."
+    },
+    {
+      "visual": {
+        "step": 5,
+        "camera": "hot-shower",
+        "heading": "Pat gently"
+      },
+      "shotHint": "The bathroom door swings shut as steam puffs stay inside. Apricot gently pats its damp cheek with a soft blue towel.",
+      "narration": "Gently pat your skin dry. While it’s still damp, put on a fragrance-free cream or ointment right away."
+    },
+    {
+      "visual": {
+        "step": 6,
+        "camera": "hot-shower",
+        "heading": "Stop at the ding"
+      },
+      "shotHint": "Apricot hugs itself under a gentle blue shower. A timer dings inside the green wedge and two hearts float up.",
+      "narration": "There’s your timer. You’re ready to get out. Your bath mat was expecting you sometime tomorrow."
+    },
+    {
+      "visual": {
+        "camera": "follow",
+        "heading": "Follow for more facts"
+      },
+      "shotHint": "Apricot hugs a heart under the follow invitation.",
+      "narration": "Follow for more facts about your body."
+    }
+  ],
+  "niche": "beauty",
+  "title": "How to Shower When Your Skin Is Dry",
+  "caption": "For dry skin, try warm showers lasting five to ten minutes. Pat dry, apply a fragrance-free cream or ointment while your skin is still damp, and see a dermatologist if dryness persists.\n\nSources: https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin https://www.aad.org/public/diseases/a-z/dry-skin-causes https://health.clevelandclinic.org/how-to-choose-the-best-moisturizer-for-your-dry-skin\n\n#GlowTheory #DrySkin #ShowerTips #SkinCare"
+}

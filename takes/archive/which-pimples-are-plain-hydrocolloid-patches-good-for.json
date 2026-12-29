@@ -1,0 +1,70 @@
+{
+  "hook": "Your cheek appears to be in a different time zone.",
+  "beats": [
+    {
+      "visual": {
+        "step": 1,
+        "camera": "patch-myth",
+        "heading": "Check the spot"
+      },
+      "shotHint": "Apricot presses a pink star patch onto its cheek. A wall clock spins through the hours while a magnifier shows a deep red bump and a dry patch.",
+      "narration": "Your clock has made several trips around the dial. The bump under that pink star hasn’t moved."
+    },
+    {
+      "visual": {
+        "step": 4,
+        "camera": "patch-myth",
+        "heading": "Look for fluid"
+      },
+      "shotHint": "Two cross sections: a dark plugged pore and a deep closed red bump. Patches land on both, frown and wait under question marks.",
+      "narration": "You give it more time. A plain hydrocolloid patch still can’t draw out a deep, closed bump."
+    },
+    {
+      "visual": {
+        "step": 2,
+        "camera": "patch-myth",
+        "heading": "Know the limits"
+      },
+      "shotHint": "A smiling gel pad sips water drops from a puddle and puffs up white. A vacuum nozzle slides in and gets crossed out.",
+      "narration": "The gel soaks up fluid at the surface. You were counting on suction."
+    },
+    {
+      "visual": {
+        "step": 5,
+        "camera": "patch-myth",
+        "heading": "Skip the squeeze"
+      },
+      "shotHint": "Pinching paws near Apricot's cheek get crossed out. Water splashes, a lilac towel pats dry, then a paw presses the star patch on.",
+      "narration": "Never squeeze a pimple to get it ready. If it’s already draining on its own, wash, pat dry and apply the patch."
+    },
+    {
+      "visual": {
+        "step": 3,
+        "camera": "patch-myth",
+        "heading": "Watch the gel"
+      },
+      "shotHint": "Skin cross section: an opened spot beads fluid. The patch lands, drops travel up into the gel, a white blob grows and the red ring calms.",
+      "narration": "Now there’s fluid for the gel to absorb. You can see it turning white."
+    },
+    {
+      "visual": {
+        "step": 6,
+        "camera": "patch-myth",
+        "heading": "Keep hands off"
+      },
+      "shotHint": "Apricot's paw reaches for its cheek and bonks off the patch twice. The wall clock pops back in, spinning, and Apricot stares at it.",
+      "narration": "The patch also protects the spot from picking. You’ve got both hands free to wind the clock."
+    },
+    {
+      "visual": {
+        "camera": "follow",
+        "heading": "Follow for more facts"
+      },
+      "shotHint": "Apricot hugs a heart under the follow invitation.",
+      "narration": "Follow for more facts about your body."
+    }
+  ],
+  "niche": "beauty",
+  "title": "Which pimples are plain hydrocolloid patches good for?",
+  "caption": "Apply a plain hydrocolloid patch to clean, dry skin over a pimple already draining on its own. Never squeeze it first, and see a dermatologist if deep, painful bumps persist or multiply.\n\nSources: https://health.clevelandclinic.org/how-do-pimple-patches-work https://www.aad.org/news/diy-acne-trick https://www.aad.org/public/diseases/acne/diy/treat-deep-painful-pimple\n\n#GlowTheory #PimplePatches #AcneCare"
+}

@@ -1,0 +1,36 @@
+{
+  "niche": "bouldering",
+  "title": "How to Use a Side Pull",
+  "hook": "You are pulling the wrong way.",
+  "caption": "A side pull has its best edge facing sideways, so pull across it. Keep that arm straight, lean away from the hold and push your feet the opposite way. Which type of hold gives you the most trouble?\n\n#Bouldering #ClimbingTips #SidePull #CruxLab",
+  "beats": [
+    {
+      "shotHint": "The right hand slides down a tall vertical hold as the body drops.",
+      "narration": "You're pulling down on this hold, and your hand keeps sliding off."
+    },
+    {
+      "shotHint": "Close on the hold: its good edge faces sideways.",
+      "narration": "This is a side pull. Its best edge faces sideways, so pulling down gives you very little to hold."
+    },
+    {
+      "shotHint": "The hand pulls across the edge as the body leans away with a straight arm.",
+      "narration": "Pull across it instead. Keep that arm straight, and lean your body away from the hold."
+    },
+    {
+      "shotHint": "Both shoes press toward the hold, against the pull.",
+      "narration": "Then push your feet the opposite way, so they balance the pull of your hand."
+    },
+    {
+      "shotHint": "The body leans out farther and the hand stays put.",
+      "narration": "The more you lean, the more secure your grip becomes."
+    },
+    {
+      "shotHint": "The free left hand reaches up and takes the next hold.",
+      "narration": "Now your other hand is free to reach for the next hold."
+    },
+    {
+      "shotHint": "Standing on the mat, looking up at holds that face different ways.",
+      "narration": "Before you climb, check which way each hold faces, and plan to pull against that edge."
+    }
+  ]
+}

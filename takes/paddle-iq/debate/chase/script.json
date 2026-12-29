@@ -1,0 +1,32 @@
+{
+  "niche": "pickleball",
+  "title": "Let Your Partner Chase That Lob",
+  "hook": "The lob is going over your head.",
+  "caption": "If you can't reach a lob in a step or two, let your partner take it. Call switch, then cover the side they left. Who covers the lobs on your team?\n\n#Pickleball #Doubles #PickleballStrategy #PaddleIQ",
+  "beats": [
+    {
+      "shotHint": "The ball sails over your head as you lean back with your paddle up, too short.",
+      "narration": "That lob is going over your head. Let your partner take it."
+    },
+    {
+      "shotHint": "From above: you'd run straight back, while your partner is already cutting across behind you.",
+      "narration": "You'd have to turn and run straight back. They can already see it from the side."
+    },
+    {
+      "shotHint": "The side your partner left lights up green and you slide across into it.",
+      "narration": "Your job is the side they just left. Call switch, slide over, and cover it."
+    },
+    {
+      "shotHint": "Rewind: both of you run after the ball and the whole other half turns red and empty.",
+      "narration": "If you both chase it, the next ball goes right into the empty half."
+    },
+    {
+      "shotHint": "A shorter lob: one step back and you hit it out of the air.",
+      "narration": "If you can reach it in a step or two, take it yourself."
+    },
+    {
+      "shotHint": "You and your partner side by side, looking at each other, then at the camera.",
+      "narration": "So who covers the lobs on your team?"
+    }
+  ]
+}

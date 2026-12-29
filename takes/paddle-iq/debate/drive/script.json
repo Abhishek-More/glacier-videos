@@ -1,0 +1,28 @@
+{
+  "niche": "pickleball",
+  "title": "Stop Dropping Every Third Shot",
+  "hook": "Your third shot can be a drive.",
+  "caption": "If the return is short and bounces above your knees, drive your third shot. Keep it low, at the player still running in. If it's deep and low, drop it. Which one do you hit more?\n\n#Pickleball #ThirdShot #PickleballTips #PaddleIQ",
+  "beats": [
+    {
+      "shotHint": "You hammer a third shot. The ball is a streak skimming the net at a player still on the run.",
+      "narration": "Your third shot doesn't have to be a drop. Sometimes you should just hit the shit out of it."
+    },
+    {
+      "shotHint": "Their return lands short and bounces up above your knees, marked in green.",
+      "narration": "Look at their return. If it lands short, and it bounces above your knees, drive it."
+    },
+    {
+      "shotHint": "Low path over the net at the player still running forward.",
+      "narration": "Keep it low over the net, right at the player who's still running in."
+    },
+    {
+      "shotHint": "A deep low return at the baseline, and a soft drop into the kitchen.",
+      "narration": "If it comes in deep and low, fine. Drop it."
+    },
+    {
+      "shotHint": "You at the baseline, both paths drawn, looking at the camera.",
+      "narration": "So are you dropping because it's smart, or because somebody told you to?"
+    }
+  ]
+}

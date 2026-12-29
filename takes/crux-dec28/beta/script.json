@@ -1,0 +1,36 @@
+{
+  "niche": "bouldering",
+  "title": "Is It Rude to Yell Climbing Advice?",
+  "hook": "Nobody asked for your advice.",
+  "caption": "Before you give someone advice on a climb, ask if they want it. For a lot of people, figuring it out is the fun part. Is yelling advice helping, or showing off?\n\n#Bouldering #ClimbingTips #ClimbingGym #CruxLab",
+  "beats": [
+    {
+      "shotHint": "Halfway up the wall with four shouted speech bubbles crowding in from every side.",
+      "narration": "You're halfway up the wall, and some guy you've never met is yelling about your left foot."
+    },
+    {
+      "shotHint": "The left foot dangles beside an empty foothold, ringed.",
+      "narration": "The annoying part is, he's right."
+    },
+    {
+      "shotHint": "The foot goes on, and the next hold is suddenly in reach.",
+      "narration": "So you move it, and it works. And now you fucking hate him."
+    },
+    {
+      "shotHint": "On the wall, head dropping, the last hold right there.",
+      "narration": "Because figuring it out was the fun part, and he just took it."
+    },
+    {
+      "shotHint": "Standing on the mat with one speech bubble that asks first.",
+      "narration": "So when you're the one on the mat, ask first. Want a tip?"
+    },
+    {
+      "shotHint": "A small bubble says no. Sitting down on the mat.",
+      "narration": "If they say no, shut up and sit down."
+    },
+    {
+      "shotHint": "Both arms up on the mat, shouting again.",
+      "narration": "So is yelling advice helping, or are you just showing off?"
+    }
+  ]
+}

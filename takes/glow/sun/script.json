@@ -1,0 +1,44 @@
+{
+  "niche": "beauty",
+  "title": "You're Not Using Enough Sunscreen",
+  "hook": "One tiny dot of sunscreen.",
+  "caption": "Use at least a teaspoon of sunscreen on your face, 15 minutes before you go out. Put more on every two hours while you're outside, or after swimming or sweating.\n\nSource: American Academy of Dermatology, common sunscreen mistakes.\n\n#SkinCare #Sunscreen #SPF #GlowTheory",
+  "beats": [
+    {
+      "shotHint": "Your face is bright red except for one small white dot of sunscreen on your nose.",
+      "narration": "You put one tiny dot of sunscreen on your face, and called it a day."
+    },
+    {
+      "shotHint": "The sun leans in at the window, grinning at you.",
+      "narration": "The sun would like to thank you for that."
+    },
+    {
+      "shotHint": "Two bottles side by side: how much you used against how much you need.",
+      "narration": "Most people use about half of what they need. Or less."
+    },
+    {
+      "shotHint": "The SPF number on the bottle shrinks on its way to your face.",
+      "narration": "So the big number on your bottle isn't the number on your face."
+    },
+    {
+      "shotHint": "Sunscreen fills a teaspoon right to the edge.",
+      "narration": "For your face, use at least one full teaspoon."
+    },
+    {
+      "shotHint": "You spread it over your face while the clock moves fifteen minutes.",
+      "narration": "Put it on fifteen minutes before you go outside."
+    },
+    {
+      "shotHint": "The clock jumps two hours and you put on more.",
+      "narration": "Then put more on every two hours while you're out there."
+    },
+    {
+      "shotHint": "Calm, covered face. The sun at the window stops smiling.",
+      "narration": "Now you're covered. And the sun looks a little hurt."
+    },
+    {
+      "shotHint": "Happy face, bottle in one hand, waving with the other.",
+      "narration": "Follow for more tips about skincare."
+    }
+  ]
+}

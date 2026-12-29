@@ -1,0 +1,70 @@
+{
+  "hook": "That cheek has had quite enough.",
+  "beats": [
+    {
+      "visual": {
+        "step": 1,
+        "camera": "missed-ears",
+        "heading": "Look both ways"
+      },
+      "shotHint": "Apricot happily rubs sunscreen on one cheek as a smiling sun rises. Both floppy ears slowly flush pink and Apricot looks worried.",
+      "narration": "You’re still rubbing sunscreen into one cheek and both your ears are already pink."
+    },
+    {
+      "visual": {
+        "step": 3,
+        "camera": "missed-ears",
+        "heading": "Check your coverage"
+      },
+      "shotHint": "A stopwatch spins fast as Apricot's paw whirls over the face. An orange coverage loop closes around the face and leaves both ears outside.",
+      "narration": "You covered your entire face. Technically, your ears are outside the job description."
+    },
+    {
+      "visual": {
+        "step": 2,
+        "camera": "missed-ears",
+        "heading": "Check for exposure"
+      },
+      "shotHint": "The sun arcs across the sky while dashed golden beams stream onto both ears, which stay pink the whole way across.",
+      "narration": "They still get direct sun. And skin cancer can develop on any part of your ear."
+    },
+    {
+      "visual": {
+        "step": 4,
+        "camera": "missed-ears",
+        "heading": "Choose your SPF"
+      },
+      "shotHint": "A sunscreen tube squeezes twice. One cream dab hops onto the left ear, then a second arcs over Apricot's head onto the right ear.",
+      "narration": "Set aside a dab for each ear. Use broad-spectrum, water-resistant sunscreen with an SPF of thirty or higher."
+    },
+    {
+      "visual": {
+        "step": 5,
+        "camera": "missed-ears",
+        "heading": "Cover every fold"
+      },
+      "shotHint": "Apricot's paw rubs along the ear as white cream streaks spread. Four sparkles pop one by one at the top, fold, back and lobe.",
+      "narration": "Work it over the top, across the front, into the folds and around the back, right down to your earlobe."
+    },
+    {
+      "visual": {
+        "step": 6,
+        "camera": "missed-ears",
+        "heading": "Reapply outdoors"
+      },
+      "shotHint": "A clock hand spins two full turns. Apricot waves, then pats fresh cream on both ears again as sparkles pop under a smiling sun.",
+      "narration": "Reapply every two hours outdoors and immediately after swimming or sweating. You can take a break from that cheek."
+    },
+    {
+      "visual": {
+        "camera": "follow",
+        "heading": "Follow for more facts"
+      },
+      "shotHint": "Apricot hugs a heart under the follow invitation.",
+      "narration": "Follow for more facts about your body."
+    }
+  ],
+  "niche": "beauty",
+  "title": "Why Your Sunscreen Routine Should Include Your Ears",
+  "caption": "For ages six months and up, cover the tops, fronts and backs of both ears with broad-spectrum, water-resistant SPF thirty or higher. Reapply every two hours outdoors, even on cloudy days, and immediately after swimming or sweating.\n\nSources: https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen https://health.clevelandclinic.org/five-place-youre-probably-forgetting-to-put-sunscreen https://my.clevelandclinic.org/health/diseases/24867-skin-cancer-on-ear\n\n#GlowTheory #SunProtection #SunscreenTips #SkinCare"
+}

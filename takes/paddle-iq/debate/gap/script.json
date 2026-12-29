@@ -1,0 +1,32 @@
+{
+  "niche": "pickleball",
+  "title": "How to Move With Your Pickleball Partner",
+  "hook": "You left a gap in the middle.",
+  "caption": "When your partner moves to one side, move the same way so the space between you stays small. That leaves the far sideline open, but it's a harder shot to make. Do you and your partner move together?\n\n#Pickleball #PickleballDoubles #PickleballStrategy #PaddleIQ",
+  "beats": [
+    {
+      "shotHint": "Your partner is far out wide, you have not moved, and a ball passes between you.",
+      "narration": "Your partner moved wide to reach a ball, and you stayed where you were."
+    },
+    {
+      "shotHint": "The ball flies through the wide open middle and lands.",
+      "narration": "That opened a gap in the middle, and the next shot went straight through it."
+    },
+    {
+      "shotHint": "A rope lies between you and your partner, a steady length apart.",
+      "narration": "Picture a short rope tied between you and your partner."
+    },
+    {
+      "shotHint": "Both players slide left together, then both step back together.",
+      "narration": "When they move left, you move left. When they move back, you move back."
+    },
+    {
+      "shotHint": "The far sideline is open, but only a narrow, sharp angle reaches it.",
+      "narration": "This leaves the far sideline open, but that's a much harder shot for the other team."
+    },
+    {
+      "shotHint": "Between shots you look at your partner and close the space.",
+      "narration": "After every shot, check where your partner is, and close the space between you."
+    }
+  ]
+}

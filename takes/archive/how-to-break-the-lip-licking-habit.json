@@ -1,0 +1,70 @@
+{
+  "hook": "Another lap, another crack",
+  "beats": [
+    {
+      "visual": {
+        "step": 3,
+        "camera": "lip-balm",
+        "heading": "Watch the loop"
+      },
+      "shotHint": "A spit drop races laps around a looping arrow. Each lap the tongue flicks out and a new crack appears. Worried Apricot watches below.",
+      "narration": "Your tongue is on its third lap and your lower lip has picked up another crack."
+    },
+    {
+      "visual": {
+        "step": 1,
+        "camera": "lip-balm",
+        "heading": "Notice the relief"
+      },
+      "shotHint": "Apricot's little pink tongue swipes across its mouth. Two dry crack marks fade and it sighs happily as sparkles pop.",
+      "narration": "In fairness to your tongue, the reviews immediately after each lap are excellent."
+    },
+    {
+      "visual": {
+        "step": 2,
+        "camera": "lip-balm",
+        "heading": "Watch it evaporate"
+      },
+      "shotHint": "Apricot holds up a round hand mirror showing big pink lips. Tiny spit drops float off and vanish as fine cracks draw in.",
+      "narration": "Then the saliva evaporates. That can leave your lips even drier, and repeated licking can irritate them."
+    },
+    {
+      "visual": {
+        "step": 5,
+        "camera": "lip-balm",
+        "heading": "Reach for balm"
+      },
+      "shotHint": "Apricot's tongue peeks out, then its paw lifts a plain balm stick and swipes it on. A mint leaf and a scent puff drift away.",
+      "narration": "Next time your tongue gets into position, swipe on a fragrance-free lip balm with petrolatum instead."
+    },
+    {
+      "visual": {
+        "step": 4,
+        "camera": "lip-balm",
+        "heading": "Seal in moisture"
+      },
+      "shotHint": "One drop escapes the bare lips. Then a glossy clear dome draws over them and the other drops bounce safely underneath.",
+      "narration": "Petrolatum forms a layer that helps keep moisture in. Apply your balm several times a day."
+    },
+    {
+      "visual": {
+        "step": 6,
+        "camera": "lip-balm",
+        "heading": "Apply before bed"
+      },
+      "shotHint": "Apricot dozes under a blue blanket with glossy lips, a moon, twinkling stars and a little ointment tub on the side.",
+      "narration": "Put some on before bed, too. Your tongue can spend the night wondering what to do with its trophy."
+    },
+    {
+      "visual": {
+        "camera": "follow",
+        "heading": "Follow for more facts"
+      },
+      "shotHint": "Apricot hugs a heart under the follow invitation.",
+      "narration": "Follow for more facts about your body."
+    }
+  ],
+  "niche": "beauty",
+  "title": "How to Break the Lip Licking Habit",
+  "caption": "For dry, chapped lips, apply fragrance-free balm with petrolatum several times a day and before bed. Stop if it burns or stings, and see a dermatologist if your lips don’t improve within two to three weeks.\n\nSources: https://www.aad.org/public/everyday-care/skin-care-basics/dry/heal-dry-chapped-lips https://dermnetnz.org/topics/lip-lickers-dermatitis\n\n#GlowTheory #LipCare #ChappedLips #SkinCare"
+}

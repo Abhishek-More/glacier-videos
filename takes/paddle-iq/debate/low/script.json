@@ -1,0 +1,32 @@
+{
+  "niche": "pickleball",
+  "title": "Stop Attacking Low Balls in Pickleball",
+  "hook": "That ball was way too low.",
+  "caption": "If the ball is lower than the net, dink it. If it's above the net, you can hit down on it. How many low balls did you swing at last game?\n\n#Pickleball #PickleballStrategy #Dinking #PaddleIQ",
+  "beats": [
+    {
+      "shotHint": "You take a huge swing at a ball down by your ankles.",
+      "narration": "You took a huge swing at a ball down by your ankles."
+    },
+    {
+      "shotHint": "Your ball rises over the net to a rival whose paddle is already up, then comes straight back.",
+      "narration": "So it had to go up to get over the net. And now it's coming back at your face."
+    },
+    {
+      "shotHint": "A line at net height. A ball below it gets a soft dink.",
+      "narration": "Here's the rule. If the ball's lower than the net, be nice. Just dink it."
+    },
+    {
+      "shotHint": "The next ball floats up above the line.",
+      "narration": "Wait for one that's higher than the net. Then you can hit down on it."
+    },
+    {
+      "shotHint": "You smash it at the rivals' feet.",
+      "narration": "That's the one you beat the shit out of."
+    },
+    {
+      "shotHint": "You at the kitchen line, looking at the camera.",
+      "narration": "So how many low ones did you swing at last game?"
+    }
+  ]
+}

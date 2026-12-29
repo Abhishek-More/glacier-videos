@@ -1,0 +1,32 @@
+{
+  "niche": "bouldering",
+  "title": "Stop Pulling Yourself Up the Wall",
+  "hook": "You're pulling yourself up with your arms.",
+  "caption": "Your legs are much stronger than your arms. Keep your arms straight, step your feet up first, then push and stand. What moves first when you climb, your hands or your feet?\n\n#Bouldering #ClimbingTips #ClimbingTechnique #CruxLab",
+  "beats": [
+    {
+      "shotHint": "Chin at the hand holds, elbows sharply bent and shaking, legs dangling long below.",
+      "narration": "You're pulling yourself up with your arms, and they're already tired."
+    },
+    {
+      "shotHint": "Down at the feet: both legs straight, toes on low holds, unused holds above them.",
+      "narration": "Look at your feet. Your legs are already straight, so they have nothing left to push with."
+    },
+    {
+      "shotHint": "Arms straighten into a hang and one foot steps up to a higher hold, then the other.",
+      "narration": "Your legs are much stronger than your arms. So keep your arms straight, and step your feet up first."
+    },
+    {
+      "shotHint": "Side view: knees bent deep, hips low, arms long. The legs are loaded like springs.",
+      "narration": "Now your knees are bent, and you can push."
+    },
+    {
+      "shotHint": "The legs straighten, the body rises, and a hand arrives at the next hold with no pull.",
+      "narration": "Stand up, and let your legs carry you to the next hold."
+    },
+    {
+      "shotHint": "On the wall between moves, one hand and one foot both ready to go.",
+      "narration": "So on your next move, what goes first, your hands or your feet?"
+    }
+  ]
+}

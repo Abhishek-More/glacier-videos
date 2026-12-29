@@ -1,0 +1,28 @@
+{
+  "niche": "pickleball",
+  "title": "Stop Hitting Balls That Are Going Out",
+  "hook": "That ball was going out.",
+  "caption": "If you're at the kitchen and a hard ball is still rising at your shoulders, it's probably going long. Turn, get your paddle out of the way and watch it land. How many out balls did you save last game?\n\n#Pickleball #PickleballTips #PickleballStrategy #PaddleIQ",
+  "beats": [
+    {
+      "shotHint": "At the kitchen, you reach up and hit a hard ball at shoulder height. Its dotted path lands well past your baseline.",
+      "narration": "That ball was going way out. You hit it anyway, and saved the point for them."
+    },
+    {
+      "shotHint": "Freeze at your shoulders as the ball rises past. The rest of its path runs long.",
+      "narration": "You're up at the kitchen. It's coming in hard, and it's still rising at your shoulders. Let it fucking go."
+    },
+    {
+      "shotHint": "You turn sideways, paddle tucked away, and watch the ball land out behind you.",
+      "narration": "Turn your shoulders, get your paddle out of the way, and watch it land."
+    },
+    {
+      "shotHint": "One ball drops just inside the line. You shrug.",
+      "narration": "Sometimes it drops in. You'll live."
+    },
+    {
+      "shotHint": "You swat at another high one while your partner stares at you.",
+      "narration": "So how many out balls did you save for them last game?"
+    }
+  ]
+}

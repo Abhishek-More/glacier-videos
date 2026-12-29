@@ -7,7 +7,7 @@ const beat = z.object({
 }).strict();
 
 export const Script = z.object({
-  niche: z.enum(['bouldering', 'pickleball']),
+  niche: z.enum(['bouldering', 'pickleball', 'beauty']),
   title: z.string().trim().min(1).max(100),
   hook: z.string().trim().min(1).max(60),
   caption: z.string().trim().min(1).max(2000),

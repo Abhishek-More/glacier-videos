@@ -1,0 +1,36 @@
+{
+  "niche": "bouldering",
+  "title": "Stop Hugging the Wall on a Slab",
+  "hook": "You're hugging the wall, and your feet are sliding.",
+  "caption": "A slab leans away from you. Move your hips out until they're over your feet, keep your hands low, and let your weight press your shoes into the wall. Do you trust your feet on slab?\n\n#Bouldering #SlabClimbing #ClimbingTips #CruxLab",
+  "beats": [
+    {
+      "shotHint": "Chest and cheek flat against a leaning wall while both shoes skid down it.",
+      "narration": "You're hugging the wall, and your feet are sliding right off it."
+    },
+    {
+      "shotHint": "Side view of the wall leaning away, with the climber pressed flat on it.",
+      "narration": "This wall leans away from you. It's called a slab, and staying close feels safer."
+    },
+    {
+      "shotHint": "Side view: a vertical line up from the shoes misses the hips, which are too far in.",
+      "narration": "But look at your hips. When you lean in, they aren't over your feet anymore, and your shoes start to slip."
+    },
+    {
+      "shotHint": "Side view: the hips move out until they sit on the vertical line above the shoes.",
+      "narration": "So move your hips away from the wall, until they're right over your feet."
+    },
+    {
+      "shotHint": "Hands low and light on the wall, arms long.",
+      "narration": "Keep your hands low, and use them for balance."
+    },
+    {
+      "shotHint": "Close on both shoes pressed firmly into the wall, not moving, then a calm step up.",
+      "narration": "Now your weight presses your shoes into the wall, and they hold."
+    },
+    {
+      "shotHint": "Standing tall on the slab, looking down at the shoes.",
+      "narration": "So do you trust your feet, or do you still hug the wall?"
+    }
+  ]
+}

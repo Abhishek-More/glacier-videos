@@ -1,0 +1,71 @@
+{
+  "hook": "It landed on orange’s side. Whose fault?",
+  "beats": [
+    {
+      "visual": {
+        "shot": "spin",
+        "camera": "court",
+        "heading": "Whose fault?"
+      },
+      "shotHint": "Rival's backspin lands on blue's side, then spins back over the net while blue watches. Blue loses the rally",
+      "narration": "Orange hits a ball that bounces on your side, spins back over the net and lands on his. You lose the rally."
+    },
+    {
+      "visual": {
+        "shot": "ready",
+        "camera": "court",
+        "heading": "Track the bounce"
+      },
+      "shotHint": "Blue settles back in ready position, assuming a ball heading home is the rival's problem",
+      "narration": "Fair enough. You figured the ball had kindly taken care of the return."
+    },
+    {
+      "visual": {
+        "shot": "smug",
+        "camera": "court",
+        "heading": "Hold the applause"
+      },
+      "shotHint": "Blue celebrates as the ball drifts back toward the rival",
+      "narration": "It bounced in bounds on your side. You still had to hit it. Lovely celebration, though."
+    },
+    {
+      "visual": {
+        "shot": "reach",
+        "camera": "court",
+        "heading": "Wait to reach"
+      },
+      "shotHint": "The only limit: reaching across before the ball fully crosses back is a fault, like this",
+      "narration": "Chase it, but wait until the whole ball crosses back. Reach across this early and you’re at fault."
+    },
+    {
+      "visual": {
+        "shot": "winner",
+        "camera": "court",
+        "heading": "Beat the bounce"
+      },
+      "shotHint": "Chase it next time. Hit it before it lands and blue keeps the point alive",
+      "narration": "Now reach over or go around the post. Avoid the net and its supports. Hit it before it lands. Rally’s alive."
+    },
+    {
+      "visual": {
+        "shot": "protest",
+        "camera": "court",
+        "heading": "Know the exception"
+      },
+      "shotHint": "Rival protests, but the rulebook lets blue reach over once the ball is back",
+      "narration": "Orange objects to the perfectly legal reach. Apparently he preferred the celebration."
+    },
+    {
+      "visual": {
+        "shot": "follow",
+        "camera": "court",
+        "heading": "Paddle IQ"
+      },
+      "shotHint": "Pip tosses the ball and winks.",
+      "narration": "Follow for more pickleball tips."
+    }
+  ],
+  "niche": "pickleball",
+  "title": "How to return a pickleball that spins back over the net",
+  "caption": "If the ball bounces in bounds on your side and spins back untouched, wait until it crosses entirely back before reaching over or going around the post. Hit it before it lands and avoid the net and its supports.\n\nSources: https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf#page=33 https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf#page=34\n\n#PaddleIQ #PickleballRules #PickleballTips #Backspin"
+}

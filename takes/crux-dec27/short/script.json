@@ -1,0 +1,28 @@
+{
+  "niche": "bouldering",
+  "title": "You're Not Too Short for That Climb",
+  "hook": "You missed it by two inches.",
+  "caption": "Can't reach the next hold? Before you blame your height, step one foot up higher, get your hips over it and stand up. Was it your height, or your feet?\n\n#Bouldering #ClimbingTips #Footwork #CruxLab",
+  "beats": [
+    {
+      "shotHint": "Stretched flat out, fingers clawing at air just below the next hold.",
+      "narration": "You missed that hold by two inches. So you told everybody you're too short."
+    },
+    {
+      "shotHint": "Look down: both shoes are still on the lowest footholds while higher ones sit empty.",
+      "narration": "Maybe. But look at your feet. They're still way the fuck down there."
+    },
+    {
+      "shotHint": "One foot steps up high, the hips shift over it and the leg stands up.",
+      "narration": "Step one foot up higher. Get your hips over it, and stand up on that leg."
+    },
+    {
+      "shotHint": "The same hand wraps the hold with room to spare.",
+      "narration": "Same arms. And now you've got the damn hold."
+    },
+    {
+      "shotHint": "Hanging on the hold, glancing down at the feet.",
+      "narration": "So was it your height, or were you just being lazy with your feet?"
+    }
+  ]
+}

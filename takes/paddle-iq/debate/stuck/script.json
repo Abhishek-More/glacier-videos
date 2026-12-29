@@ -1,0 +1,32 @@
+{
+  "niche": "pickleball",
+  "title": "Stop Hitting to the Player at the Net",
+  "hook": "You keep hitting to the player at the net.",
+  "caption": "When one opponent is at the net and the other is still back, hit to the one who's back. Aim low, at their feet, and they have to stay there. Who do you hit to?\n\n#Pickleball #PickleballStrategy #PickleballTips #PaddleIQ",
+  "beats": [
+    {
+      "shotHint": "Your ball flies straight to the rival at the net, whose paddle is already up and waiting.",
+      "narration": "You keep hitting the ball to the player at the net. Hit it to the other one."
+    },
+    {
+      "shotHint": "The rival at the net hits down, and the ball lands at your shoes.",
+      "narration": "The player at the net can hit down on it, right at your feet."
+    },
+    {
+      "shotHint": "The other rival is alone near the baseline, on a green patch of court.",
+      "narration": "Their partner is still back by the baseline. Aim low, at that player's feet."
+    },
+    {
+      "shotHint": "The deep rival bends for a low ball and lifts it up, still stuck by the baseline.",
+      "narration": "They have to hit it up, and it's hard for them to move forward."
+    },
+    {
+      "shotHint": "You and your partner stand side by side at the kitchen line, looking across.",
+      "narration": "So you keep the net, and they don't."
+    },
+    {
+      "shotHint": "Both paths drawn on the court from your paddle, one red to the net player, one green deep.",
+      "narration": "So who do you hit to, the closest player, or the one who's still back?"
+    }
+  ]
+}

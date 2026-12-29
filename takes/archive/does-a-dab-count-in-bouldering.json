@@ -1,0 +1,43 @@
+{
+  "hook": "Your foot touched the mat.",
+  "beats": [
+    {
+      "visual": {
+        "camera": "brush"
+      },
+      "shotHint": "One shoe scrapes across the mat while the climber hangs from the wall by both hands.",
+      "narration": "Your foot just brushed the mat. And you kept climbing like nobody fucking saw it."
+    },
+    {
+      "visual": {
+        "camera": "dab"
+      },
+      "shotHint": "The same scrape again in close up, then the climber hanging low over the mat.",
+      "narration": "That's called a dab. Touch the mat mid climb, and a lot of climbers say you start over."
+    },
+    {
+      "visual": {
+        "camera": "loose"
+      },
+      "shotHint": "Both feet peel off the footholds and the legs swing down.",
+      "narration": "You cut loose, and your legs swung too low."
+    },
+    {
+      "visual": {
+        "camera": "toes"
+      },
+      "shotHint": "Toes dig into the hold and stay there through the whole reach.",
+      "narration": "So pull hard with your toes while you reach. Your feet stay on, and nothing touches."
+    },
+    {
+      "visual": {
+        "camera": "end"
+      },
+      "shotHint": "The scrape once more, then the climber holding the last hold.",
+      "narration": "But it was one little brush. And you finished the climb. Are you counting it?"
+    }
+  ],
+  "niche": "bouldering",
+  "title": "Does a Dab Count in Bouldering?",
+  "caption": "Touch the mat mid climb and it's called a dab. A lot of climbers say you start over. Pull with your toes while you reach and it won't come up. One little brush: are you counting it?\n\n#Bouldering #ClimbingTips #Dab #CruxLab"
+}

@@ -1,0 +1,64 @@
+{
+  "hook": "Whose feet count?",
+  "beats": [
+    {
+      "visual": {
+        "camera": "court"
+      },
+      "shotHint": "A falling player grabs a teammate’s shirt.",
+      "narration": "You just hit the best volley of your life. And your partner's shirt is about to ruin it."
+    },
+    {
+      "visual": {
+        "camera": "court"
+      },
+      "shotHint": "Replay the grab as momentum carries the player forward.",
+      "narration": "You're falling into the kitchen. So you grab your partner. Excellent reflexes."
+    },
+    {
+      "visual": {
+        "camera": "court"
+      },
+      "shotHint": "Spotlight both shoes behind the kitchen line.",
+      "narration": "Look at your feet. Both outside. Not even touching the line."
+    },
+    {
+      "visual": {
+        "camera": "court"
+      },
+      "shotHint": "Reveal the teammate’s foot inside the kitchen.",
+      "narration": "Now look at his. Shit."
+    },
+    {
+      "visual": {
+        "camera": "court"
+      },
+      "shotHint": "Link the volley, the grab, and the grounded shoe.",
+      "narration": "If your momentum from a volley makes you touch someone who's touching the kitchen, that's a fault. Even if the ball is already dead."
+    },
+    {
+      "visual": {
+        "camera": "court"
+      },
+      "shotHint": "Replay with the supporting teammate outside the kitchen.",
+      "narration": "But if your partner's completely outside the kitchen, he can actually catch you."
+    },
+    {
+      "visual": {
+        "camera": "court"
+      },
+      "shotHint": "The shorts catch saves the rally.",
+      "narration": "You save the rally. And discover why those shorts came with a fucking drawstring."
+    },
+    {
+      "visual": {
+        "camera": "court"
+      },
+      "shotHint": "Paddle IQ tosses the ball, catches it and winks.",
+      "narration": "Follow for more pickleball tips."
+    }
+  ],
+  "niche": "pickleball",
+  "title": "Both Feet Out. Still a Kitchen Fault?",
+  "caption": "Your shoes never touch the kitchen. Your partner’s do. Does the volley count? Watch what happens when you grab their shirt.\n\n#Pickleball #PickleballRules #Doubles #KitchenFault #PaddleIQ"
+}

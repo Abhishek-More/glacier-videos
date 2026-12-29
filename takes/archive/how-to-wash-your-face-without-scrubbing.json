@@ -1,0 +1,70 @@
+{
+  "hook": "Your cheek is getting the full kitchen treatment",
+  "beats": [
+    {
+      "visual": {
+        "step": 1,
+        "camera": "face-wash",
+        "heading": "Check your technique"
+      },
+      "shotHint": "Apricot zigzags a rough striped washcloth across one cheek while a thought bubble shows a sponge scrubbing a frying pan.",
+      "narration": "Your cheek is getting the full treatment you normally reserve for a frying pan with an egg stuck to it."
+    },
+    {
+      "visual": {
+        "step": 2,
+        "camera": "face-wash",
+        "heading": "Notice the sting"
+      },
+      "shotHint": "The washcloth drops. Both cheeks flush red, tight pinch marks twitch at the edges and little sting sparks pop.",
+      "narration": "You figured a little extra effort would get the oil off. Now both cheeks sting."
+    },
+    {
+      "visual": {
+        "step": 3,
+        "camera": "face-wash",
+        "heading": "Ease up"
+      },
+      "shotHint": "Magnifying lens view: a rough cloth drags back and forth over skin tiles that wobble, turn pink and throw sparks.",
+      "narration": "Even if your skin is oily, scrubbing harder won’t get it cleaner. All that friction can irritate it."
+    },
+    {
+      "visual": {
+        "step": 4,
+        "camera": "face-wash",
+        "heading": "Go lukewarm"
+      },
+      "shotHint": "A faucet dial swings from hot to the middle as water pours, then a pump drops a pearl of cleanser onto Apricot's fingertips.",
+      "narration": "Wet your face with lukewarm water. Put a little mild, grit-free cleanser on your fingertips."
+    },
+    {
+      "visual": {
+        "step": 5,
+        "camera": "face-wash",
+        "heading": "Wash gently"
+      },
+      "shotHint": "Arrows guide paws in small circles on both cheeks, rinse drops fall, then a soft pink towel pats in and out.",
+      "narration": "Gently massage it in with your fingertips. Rinse with lukewarm water, then pat dry with a soft towel."
+    },
+    {
+      "visual": {
+        "step": 6,
+        "camera": "face-wash",
+        "heading": "Keep it gentle"
+      },
+      "shotHint": "The rough washcloth scrubs a bubbly frying pan while a smiling Apricot gently pats one calm cheek.",
+      "narration": "Your fingertips handled the whole job. Now you have to explain to your washcloth why it’s doing dishes."
+    },
+    {
+      "visual": {
+        "camera": "follow",
+        "heading": "Follow for more facts"
+      },
+      "shotHint": "Apricot hugs a heart under the follow invitation.",
+      "narration": "Follow for more facts about your body."
+    }
+  ],
+  "niche": "beauty",
+  "title": "How to Wash Your Face Without Scrubbing",
+  "caption": "For everyday washing, gently apply a mild, alcohol-free, non-abrasive cleanser with your fingertips. Use lukewarm water to wet your face and rinse, then pat dry with a soft towel. See a dermatologist if irritation persists.\n\nSources: https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101 https://www.aad.org/public/everyday-care/skin-care-secrets/face/treat-large-pores\n\n#GlowTheory #FaceWashing #GentleSkinCare #SkinCareTips"
+}

@@ -1,0 +1,70 @@
+{
+  "hook": "Your cheeks have three suspects.",
+  "beats": [
+    {
+      "visual": {
+        "step": 2,
+        "camera": "patch-test",
+        "heading": "Check your cheeks"
+      },
+      "shotHint": "Red bumps freckle Apricot's cheeks while a dashed ring swings between a jar, a tube and a bottle.",
+      "narration": "Your cheeks are covered in red bumps, and you’ve narrowed it down to three suspects."
+    },
+    {
+      "visual": {
+        "step": 1,
+        "camera": "patch-test",
+        "heading": "Go easy"
+      },
+      "shotHint": "Apricot cradles a new mint jar and dabs cream on forehead, both cheeks and chin all at once.",
+      "narration": "You only tried a dab. On every available part of your face."
+    },
+    {
+      "visual": {
+        "step": 3,
+        "camera": "patch-test",
+        "heading": "Pick a test spot"
+      },
+      "shotHint": "A quarter lands on the inside of a furry arm, lifts away, and a mint dab fills its dashed outline.",
+      "narration": "Try your new cream inside your elbow first. A spot the size of a quarter can reveal irritation or an allergic reaction."
+    },
+    {
+      "visual": {
+        "step": 4,
+        "camera": "patch-test",
+        "heading": "Test twice daily"
+      },
+      "shotHint": "Ten day dots fill with sun and moon halves while the arm patch gets a fresh shine each time.",
+      "narration": "Apply your usual amount morning and night for seven to ten days. Follow the label’s rinsing instructions."
+    },
+    {
+      "visual": {
+        "step": 5,
+        "camera": "patch-test",
+        "heading": "Watch for changes"
+      },
+      "shotHint": "The patch turns red, water buddies rinse it clean, and the mint jar gets a red no sign.",
+      "narration": "Redness, itching or swelling? Gently wash it off and stop. See a dermatologist for severe or persistent symptoms."
+    },
+    {
+      "visual": {
+        "step": 6,
+        "camera": "patch-test",
+        "heading": "Proceed with care"
+      },
+      "shotHint": "Apricot pats mint cream on a cheek, a green check pops, and hearts float up.",
+      "narration": "No reaction? You can try it on your face. Your cheeks can still object to clearing the suspect."
+    },
+    {
+      "visual": {
+        "camera": "follow",
+        "heading": "Follow for more facts"
+      },
+      "shotHint": "Apricot hugs a heart under the follow invitation.",
+      "narration": "Follow for more facts about your body."
+    }
+  ],
+  "niche": "beauty",
+  "title": "How to Try a New Face Cream on Your Elbow First",
+  "caption": "Test your usual amount on a quarter-sized spot inside your elbow twice daily for seven to ten days. Even if the spot stays clear, your face can still react.\n\nSources: https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products https://dermnetnz.org/topics/open-application-test\n\n#GlowTheory #SkinCare #SensitiveSkin #SkinCareTips"
+}

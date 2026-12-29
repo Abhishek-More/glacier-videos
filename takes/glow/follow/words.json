@@ -1,0 +1,35 @@
+{
+  "duration": 2.24,
+  "words": [
+    {
+      "text": "Follow",
+      "start": 0,
+      "end": 0.4
+    },
+    {
+      "text": "for",
+      "start": 0.48,
+      "end": 0.56
+    },
+    {
+      "text": "more",
+      "start": 0.64,
+      "end": 0.8
+    },
+    {
+      "text": "tips",
+      "start": 0.88,
+      "end": 1.12
+    },
+    {
+      "text": "about",
+      "start": 1.24,
+      "end": 1.36
+    },
+    {
+      "text": "skincare.",
+      "start": 1.44,
+      "end": 2.24
+    }
+  ]
+}

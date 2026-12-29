@@ -1,24 +1,24 @@
 ---
 name: scriptwriter
-description: Write or revise Glacier short-form video scripts, hooks and voiceovers, including Crux Lab climbing shorts. Default to profane, second-person deadpan comedy that teaches one real tip.
+description: Write or revise Glacier short-form video scripts, hooks and voiceovers, including Crux Lab climbing shorts. Default to clean, formal, informative second-person narration that teaches one real tip. No curse words.
 ---
 
-Write for one straight-faced narrator. Tell a story the viewer would rather you didn't know about them.
+Write for one calm, knowledgeable narrator, like a good coach explaining a single point. The viewer should finish knowing what to do, why it works and how to tell they did it right.
 
-Before writing narration, design frame zero. Write the first `shotHint` as a single still showing the most surprising supported consequence or contrast already happening. A climber's hips are already swinging clear of the wall; fine lines already mark just one cheek in the mirror. No intro, fade-in, setup or product card. Hide the text and mute the audio: can a stranger tell what's happening and why it's unusual in one second? If not, change the picture. Write the opening line around it, explain it later and save the fix and punchline. Check the actual first rendered frame, including on manual Blender takes.
+Before writing narration, design frame zero. Write the first `shotHint` as a single still showing the most surprising supported consequence or contrast already happening. A climber's hips are already swinging clear of the wall; fine lines already mark just one cheek in the mirror. No intro, fade-in, setup or product card. Hide the text and mute the audio: can a stranger tell what's happening and why it's unusual in one second? If not, change the picture. Write the opening line around it and explain it later. Check the actual first rendered frame, including on manual Blender takes.
 
-Always narrate in second person, across every niche and format. The viewer makes the mistake, tries the fix and gets the punchline. Use “you” or “your” in the opening beat and at least half the beats. Never switch to “I”, “we” or a story about someone else. Commands and short punchlines can leave “you” implied.
+Always narrate in second person, across every niche and format. Use “you” or “your” in the opening beat and at least half the beats. Never switch to “I”, “we” or a story about someone else. Commands can leave “you” implied.
 
-- Open on the exact moment things go wrong. Give “you” a small, embarrassing stake besides getting the move right. Skip the intro and rhetorical hook.
-- Let the viewer make a perfectly reasonable excuse or try a fix. Make that choice cause the next problem. Use a short reply, then let the narrator quietly contradict it. Don't announce the joke.
-- Show the real fix in the middle. Name the physical cue and why it works in plain language. The viewer should be able to try it. Preserve the brief's facts, qualifications, sources and disclosures.
-- Let the fix work. Then bring back a detail from the opening that makes success awkward. Put the funniest word last and cut. No recap, motivational sign-off or spoken sales pitch.
+- Open on the problem and what it costs the viewer. State it plainly. Skip the intro and rhetorical hook.
+- Explain the cause. If there's a common fix that doesn't work, say why.
+- Give the real fix by the middle. Name the physical cue and why it works in plain language. The viewer should be able to try it. Preserve the brief's facts, qualifications, sources and disclosures.
+- Show the fix working, then end on the most useful detail, such as how to check it or when it doesn't apply. No recap, motivational sign-off or spoken sales pitch.
 
-Swear in the narration unless the brief asks for a clean take. Use uncensored words like “fuck” and “shit” where the viewer's composure cracks or a friend gets the last word. Keep the technique cue clear. The joke should still work without the profanity.
+Never use curse words, in any niche: not in narration, titles, hooks, captions or on-screen text. That includes mild ones like “damn” and “hell”, censored spellings and bleeps. Leave out slang, insults, innuendo and jokes at the viewer's expense too. Formal means precise and respectful, not stiff: use complete sentences and everyday words, and define any technical term in a few words.
 
-Read it aloud. Alternate conversational sentences with very short beats. Use commas and periods for pauses. Leave out stage directions and quotation marks around dialogue: Kokoro attaches opening quotes to the preceding word and breaks caption alignment. Cut any joke that could be pasted onto a different tip. Vary the predicament, not just the nouns.
+Read it aloud. Vary sentence length and keep each sentence to one idea. Use commas and periods for pauses. Leave out stage directions and quotation marks around dialogue: Kokoro attaches opening quotes to the preceding word and breaks caption alignment. Cut any line that doesn't help the viewer understand or do the tip.
 
-Use `scripts/hip-turn.txt` for spoken rhythm and `scripts/chalk-bag-spills.json` for shot-driven timing. Don't reuse their jokes. Keep narration to 50 to 150 words, spell out numbers and keep dialogue speakable by one voice.
+Many scripts in `scripts/` and `takes/` use an older comic style with swearing. Use them for shot timing and file format only, never for tone or wording. Keep narration to 50 to 150 words, spell out numbers and keep it speakable by one voice.
 
 Pair each spoken beat with a separate `shotHint`: one short, concrete action, contrast or reveal for the director, at most 160 characters. Stick to what the approved tip can show. Keep directions out of `narration`.
 

@@ -1,0 +1,88 @@
+{
+  "hook": "Same moisturizer. Why does your skin feel different?",
+  "beats": [
+    {
+      "visual": {
+        "step": 1,
+        "camera": "menopause-collagen",
+        "heading": "Overnight?"
+      },
+      "shotHint": "Apricot spots new lines in the mirror and looks twice.",
+      "narration": "You look in the mirror one morning and wonder how the hell you aged ten years overnight."
+    },
+    {
+      "visual": {
+        "step": 2,
+        "camera": "menopause-collagen",
+        "heading": "Same routine"
+      },
+      "shotHint": "Repeat the same moisturizer and water routine.",
+      "narration": "You're using the same moisturizer. Drinking the same amount of water. Doing absolutely nothing differently."
+    },
+    {
+      "visual": {
+        "step": 3,
+        "camera": "menopause-collagen",
+        "heading": "Under the surface"
+      },
+      "shotHint": "Zoom from a cheek into the support structure beneath the skin.",
+      "narration": "But underneath your skin, something has changed."
+    },
+    {
+      "visual": {
+        "step": 4,
+        "camera": "menopause-collagen",
+        "heading": "Five years"
+      },
+      "shotHint": "Three out of ten collagen supports fade from view.",
+      "narration": "During the first five years of menopause, your skin can lose around thirty percent of its collagen."
+    },
+    {
+      "visual": {
+        "step": 5,
+        "camera": "menopause-collagen",
+        "heading": "Think mattress"
+      },
+      "shotHint": "Springs vanish. The mattress sinks under Apricot.",
+      "narration": "Think of collagen as the springs inside a mattress. Remove enough springs, and suddenly everything starts to sag."
+    },
+    {
+      "visual": {
+        "step": 6,
+        "camera": "menopause-collagen",
+        "heading": "Smile lines"
+      },
+      "shotHint": "Apricot smiles, then relaxes. The smile lines stay.",
+      "narration": "That's why your jawline can soften and your smile lines can stick around long after you've stopped smiling."
+    },
+    {
+      "visual": {
+        "step": 7,
+        "camera": "menopause-collagen",
+        "heading": "Protect collagen"
+      },
+      "shotHint": "A sunscreen shield blocks incoming rays. New collagen fibers begin to form.",
+      "narration": "Daily sunscreen helps protect the collagen you still have. Retinol can also help stimulate collagen production."
+    },
+    {
+      "visual": {
+        "step": 8,
+        "camera": "menopause-collagen",
+        "heading": "Still friends"
+      },
+      "shotHint": "Apricot apologetically hugs the familiar jar.",
+      "narration": "Turns out, your moisturizer wasn't the one that changed."
+    },
+    {
+      "visual": {
+        "camera": "follow",
+        "heading": "Follow for more facts"
+      },
+      "shotHint": "Apricot hugs a heart under the follow invitation.",
+      "narration": "Follow for more facts about your body."
+    }
+  ],
+  "niche": "beauty",
+  "title": "What Happens to Your Skin in the First Five Years of Menopause",
+  "caption": "Same routine, different skin? During the first five years of menopause, skin can lose around 30% of its collagen. Daily sun protection helps limit further damage. Retinol can irritate sensitive skin, so start slowly if you use it.\n\n#GlowTheory #Menopause #Collagen #SkinFacts"
+}

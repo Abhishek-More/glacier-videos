@@ -1,0 +1,36 @@
+{
+  "niche": "pickleball",
+  "title": "Stay Back After You Serve",
+  "hook": "You moved up too early.",
+  "caption": "The return of serve has to bounce before you can hit it. Stay behind the baseline until you see where it lands, then step in and hit your third shot. Do you wait, or do you start moving right away?\n\n#Pickleball #PickleballServe #PickleballTips #PaddleIQ",
+  "beats": [
+    {
+      "shotHint": "You are well inside the court as a deep return lands behind you.",
+      "narration": "You ran forward after your serve, and now the return is landing behind you."
+    },
+    {
+      "shotHint": "The bounce of the return, shown up close.",
+      "narration": "The return has to bounce before you can hit it. That's part of the two-bounce rule."
+    },
+    {
+      "shotHint": "Inside the court, you are caught as the ball bounces at your shoes.",
+      "narration": "If you're already inside the court, a deep return will bounce at your feet."
+    },
+    {
+      "shotHint": "After the serve, you and your partner stay behind the baseline.",
+      "narration": "So after you serve, stay behind the baseline. Your partner should stay back too."
+    },
+    {
+      "shotHint": "The return bounces in front of you and you step in to hit it.",
+      "narration": "Let the ball bounce in front of you, and then step forward to hit it."
+    },
+    {
+      "shotHint": "A soft third shot is in the air as both of you walk up together.",
+      "narration": "If your third shot is soft and low, move up together while it's in the air."
+    },
+    {
+      "shotHint": "A short return bounces and you still reach it from the baseline.",
+      "narration": "If the return is short, you can still step in and reach it."
+    }
+  ]
+}

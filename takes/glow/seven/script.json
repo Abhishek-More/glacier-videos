@@ -1,0 +1,40 @@
+{
+  "niche": "beauty",
+  "title": "You're Using Too Many Skincare Products",
+  "hook": "Seven products. One angry face.",
+  "caption": "Using a lot of products at once can irritate your skin. Go back to a gentle cleanser, a moisturizer and sunscreen. Test each new product on a small spot, like the bend of your elbow, twice a day for 7 to 10 days.\n\nSource: American Academy of Dermatology, how to test skin care products.\n\n#SkinCare #SkinCareRoutine #SensitiveSkin #GlowTheory",
+  "beats": [
+    {
+      "shotHint": "Your face is blotchy and red behind a crowded row of seven bottles.",
+      "narration": "You put seven new products on your face last night. And now your face is mad at you."
+    },
+    {
+      "shotHint": "The seven bottles stand in a police lineup. Their eyes all look away.",
+      "narration": "One of them did this. And none of them are talking."
+    },
+    {
+      "shotHint": "Bottles pile on, one after another, and the red patches spread.",
+      "narration": "Using a lot of products at once can irritate your skin."
+    },
+    {
+      "shotHint": "Four bottles slide off. Cleanser, cream and sunscreen stay.",
+      "narration": "So go back to three. A gentle cleanser, a moisturizer, and sunscreen."
+    },
+    {
+      "shotHint": "One bottle steps forward and a dab goes on the inside of your elbow.",
+      "narration": "When your skin calms down, add one new thing at a time. Test it on your arm first, for at least a week."
+    },
+    {
+      "shotHint": "Your arm stays clear, and the bottle gets a green check.",
+      "narration": "If your arm's fine, it can go on your face."
+    },
+    {
+      "shotHint": "Calm face. One lonely bottle in the lineup starts to sweat.",
+      "narration": "And if your face gets mad again, you'll know exactly who did it."
+    },
+    {
+      "shotHint": "Happy face, cream in one hand, waving with the other.",
+      "narration": "Follow for more tips about skincare."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "hook": "Your side window lets in more than the view.",
+  "beats": [
+    {
+      "visual": {
+        "step": 1,
+        "camera": "driver-window",
+        "heading": "One side first?"
+      },
+      "shotHint": "Apricot turns in a mirror. Fine lines appear on just the cheek next to the window.",
+      "narration": "One side of your face can age faster than the other. And your car might be responsible."
+    },
+    {
+      "visual": {
+        "step": 2,
+        "camera": "driver-window",
+        "heading": "Beach day only?"
+      },
+      "shotHint": "Apricot applies sunscreen at the beach. Cut to the car with a bag of groceries.",
+      "narration": "You put sunscreen on when you go to the beach. But when you drive to the grocery store? Probably not."
+    },
+    {
+      "visual": {
+        "step": 3,
+        "camera": "driver-window",
+        "heading": "The windshield"
+      },
+      "shotHint": "UVA strikes a windshield; most rays stop at the glass. Show the study average.",
+      "narration": "Researchers tested twenty-nine cars. The average windshield blocked ninety-six percent of UVA rays."
+    },
+    {
+      "visual": {
+        "step": 4,
+        "camera": "driver-window",
+        "heading": "The side window"
+      },
+      "shotHint": "Switch to the driver's side window and show more UVA passing through to Apricot's cheek.",
+      "narration": "Your side window? Just seventy-one percent, on average."
+    },
+    {
+      "visual": {
+        "step": 5,
+        "camera": "driver-window",
+        "heading": "Beneath your skin"
+      },
+      "shotHint": "Magnify the skin. Violet rays reach the deeper layer and break down supporting fibers.",
+      "narration": "Those rays penetrate deep into your skin, damaging the collagen that keeps it firm."
+    },
+    {
+      "visual": {
+        "step": 6,
+        "camera": "driver-window",
+        "heading": "Thirty years later"
+      },
+      "shotHint": "Years fly by as fine lines develop on the cheek nearest the window.",
+      "narration": "Now imagine doing that for thirty years."
+    },
+    {
+      "visual": {
+        "step": 7,
+        "camera": "driver-window",
+        "heading": "Before you drive"
+      },
+      "shotHint": "Apricot puts on sunscreen and picks up the keys.",
+      "narration": "Wear broad-spectrum SPF thirty or higher every morning. Even when you're driving."
+    },
+    {
+      "visual": {
+        "step": 8,
+        "camera": "driver-window",
+        "heading": "The daily commute"
+      },
+      "shotHint": "Oversized sunglasses drop onto Apricot as the car cruises along.",
+      "narration": "Apparently, your commute counts as sunbathing."
+    },
+    {
+      "visual": {
+        "camera": "follow",
+        "heading": "Follow for more facts"
+      },
+      "shotHint": "Apricot hugs a heart under the follow invitation.",
+      "narration": "Follow for more facts about your body."
+    }
+  ],
+  "niche": "beauty",
+  "title": "Why One Side of Your Face Can Age Faster in the Car",
+  "caption": "Your windshield and your side window can offer very different protection. In a study of 29 cars, windshields blocked 96% of UVA on average, compared with 71% for driver-side windows. Protection varied by car. Remember broad-spectrum SPF 30 or higher on exposed skin, and reapply as directed.\n\n#GlowTheory #SunProtection #SkinFacts"
+}

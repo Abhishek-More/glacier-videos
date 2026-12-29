@@ -1,0 +1,70 @@
+{
+  "hook": "Your cheeks just lost a fight with water",
+  "beats": [
+    {
+      "visual": {
+        "step": 2,
+        "camera": "retinol-pace",
+        "heading": "Notice the sting"
+      },
+      "shotHint": "Apricot's cheeks flush red, flakes drift down, and a water drop splashes a cheek, sending out sting lines.",
+      "narration": "Your cheeks are shedding flakes and you’ve just lost a fight with a drop of water."
+    },
+    {
+      "visual": {
+        "step": 1,
+        "camera": "retinol-pace",
+        "heading": "Check your routine"
+      },
+      "shotHint": "Apricot hugs a lilac retinol tube and rubs a cheek as seven moon tiles light up one by one above.",
+      "narration": "You figured the best way to get used to retinol was to make it a nightly habit."
+    },
+    {
+      "visual": {
+        "step": 3,
+        "camera": "retinol-pace",
+        "heading": "Ease up"
+      },
+      "shotHint": "A retinol tube pours fast drops onto a smiling skin tile. Lilac goo piles up, the tile turns red and winces.",
+      "narration": "A generous layer every night can leave your skin dry, peeling and irritated. Quite a habit."
+    },
+    {
+      "visual": {
+        "step": 4,
+        "camera": "retinol-pace",
+        "heading": "Start small"
+      },
+      "shotHint": "A pea-sized drop hops to every other moon tile while the rest nights snooze. Apricot holds the tube and watches.",
+      "narration": "Start with a low-strength retinol. A pea-sized dab for your whole face every other night gives your skin time to adjust."
+    },
+    {
+      "visual": {
+        "step": 5,
+        "camera": "retinol-pace",
+        "heading": "Wear sunscreen"
+      },
+      "shotHint": "The sun rises as a sunscreen dome arcs over Apricot. The retinol tube slides into a box and a heart pops above it.",
+      "narration": "Wear sunscreen every day. If you’re pregnant, put the retinol away and avoid all retinoids."
+    },
+    {
+      "visual": {
+        "step": 6,
+        "camera": "retinol-pace",
+        "heading": "Add nights slowly"
+      },
+      "shotHint": "Apricot hops up four moon steps, one night at a time, and calm stars twinkle at the top.",
+      "narration": "Gradually add nights as your skin tolerates it. You can finally look that drop of water in the eye."
+    },
+    {
+      "visual": {
+        "camera": "follow",
+        "heading": "Follow for more facts"
+      },
+      "shotHint": "Apricot hugs a heart under the follow invitation.",
+      "narration": "Follow for more facts about your body."
+    }
+  ],
+  "niche": "beauty",
+  "title": "How to Start Retinol Without Overdoing It",
+  "caption": "Start with a pea-sized amount of low-strength retinol every other night and increase gradually as tolerated. Follow product directions, wear sunscreen daily and avoid retinoids during pregnancy.\n\nSources: https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/retinoid-retinol https://my.clevelandclinic.org/health/treatments/23293-retinol\n\n#GlowTheory #RetinolTips #SkinCare"
+}

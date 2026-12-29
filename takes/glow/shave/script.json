@@ -1,0 +1,44 @@
+{
+  "niche": "beauty",
+  "title": "You're Shaving the Wrong Way",
+  "hook": "Your razor went the wrong way.",
+  "caption": "Wet your skin with warm water, use shaving cream and shave the way your hair grows. Rinse after each swipe and change the blade after 5 to 7 shaves. That helps prevent razor bumps and burn.\n\nSource: American Academy of Dermatology, how to shave.\n\n#SkinCare #ShavingTips #RazorBumps #GlowTheory",
+  "beats": [
+    {
+      "shotHint": "Your jaw is covered in red bumps and looks like a strawberry.",
+      "narration": "You shaved your face this morning. And now it looks like a strawberry."
+    },
+    {
+      "shotHint": "The razor drags upward through foam and the tiny hairs bend the wrong way.",
+      "narration": "You went up, because it feels closer. That's against the hair."
+    },
+    {
+      "shotHint": "Close on the skin: the hairs get yanked and red bumps pop up.",
+      "narration": "Going against the hair can give you bumps and razor burn."
+    },
+    {
+      "shotHint": "Warm water runs over your face and the little hairs go floppy.",
+      "narration": "So start with warm water. It makes the hair softer."
+    },
+    {
+      "shotHint": "A big foam beard. The razor glides down, the way the hairs point.",
+      "narration": "Then put on shaving cream, and go the way your hair grows."
+    },
+    {
+      "shotHint": "The razor swishes under the tap.",
+      "narration": "Rinse the razor after every swipe."
+    },
+    {
+      "shotHint": "A rusty old razor with a tiny gray beard next to a shiny new one.",
+      "narration": "And change the blade after five to seven shaves. Yours is old enough to vote."
+    },
+    {
+      "shotHint": "Smooth calm face. A strawberry on the counter looks up at you.",
+      "narration": "Now your face is smooth. And the strawberry wants its look back."
+    },
+    {
+      "shotHint": "Happy face, razor in one hand, waving with the other.",
+      "narration": "Follow for more tips about skincare."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "niche": "pickleball",
+  "title": "Is It Rude to Aim at Someone in Pickleball?",
+  "hook": "You aimed right at their hip.",
+  "caption": "Hitting it at a player is legal. Aim low at the hip on their paddle side, where the elbow has no room to swing. Smart, or rude?\n\n#Pickleball #PickleballStrategy #PickleballTips #PaddleIQ",
+  "beats": [
+    {
+      "shotHint": "The whole left side of the court is empty. The ball drives straight into an opponent's paddle-side hip.",
+      "narration": "You had a wide open court. And you hit it right at their hip."
+    },
+    {
+      "shotHint": "The opponent is folded up, elbow pinned, as the ball pops off.",
+      "narration": "Good. That's legal, and it's a hell of a shot."
+    },
+    {
+      "shotHint": "Close on the opponent: the paddle-side hip is ringed and the elbow jams against the ribs.",
+      "narration": "Aim for the hip on their paddle side. Their elbow gets stuck against their ribs, and they can't swing."
+    },
+    {
+      "shotHint": "Two paths: a green one at the hip and a red one at the head.",
+      "narration": "Keep it low. You're going for the hip, not the damn face."
+    },
+    {
+      "shotHint": "The opponent throws both arms up. You shrug at the camera.",
+      "narration": "So is that smart pickleball, or are you just an asshole?"
+    }
+  ]
+}

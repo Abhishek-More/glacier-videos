@@ -1,0 +1,32 @@
+{
+  "niche": "pickleball",
+  "title": "Why Crosscourt Dinks Are Safer",
+  "hook": "The net is lower in the middle.",
+  "caption": "The net is 36 inches high at the sidelines and 34 inches in the middle. A crosscourt dink passes over the lower part and has more kitchen to land in. Do you dink crosscourt or straight ahead?\n\n#Pickleball #Dinking #PickleballTips #PaddleIQ",
+  "beats": [
+    {
+      "shotHint": "A straight dink by the sideline is already hitting the top of the net.",
+      "narration": "You dinked straight ahead, and the ball hit the net."
+    },
+    {
+      "shotHint": "The whole net from the front, with its height shown at the sideline and in the middle.",
+      "narration": "The net isn't level. It's thirty-six inches high at the sidelines, but only thirty-four in the middle."
+    },
+    {
+      "shotHint": "A dink passes diagonally over the middle of the net.",
+      "narration": "When you dink crosscourt, the ball passes over that lower part."
+    },
+    {
+      "shotHint": "From above: the diagonal path across the kitchen is longer than the straight one.",
+      "narration": "The diagonal is also longer, so you have more room to land the ball in the kitchen."
+    },
+    {
+      "shotHint": "A soft crosscourt dink bounces in the opposite side of the kitchen.",
+      "narration": "Aim for the opposite side of the kitchen, and keep the ball low."
+    },
+    {
+      "shotHint": "The rival across from you has moved wide, and a straight dink lands in the open space.",
+      "narration": "Go straight ahead when the player across from you has moved and left that space open."
+    }
+  ]
+}

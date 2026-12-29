@@ -1,0 +1,32 @@
+{
+  "niche": "pickleball",
+  "title": "Is It Wrong to Pick on the Weaker Player?",
+  "hook": "You've hit every ball at the same guy.",
+  "caption": "In a tournament, hitting to the weaker player is smart. In a friendly game, spread it around and hit some to the better player too. Where do you draw the line?\n\n#Pickleball #PickleballEtiquette #PickleballStrategy #PaddleIQ",
+  "beats": [
+    {
+      "shotHint": "Many ball paths all land on one worn out rival while the other stands there bored.",
+      "narration": "You've hit nine balls in a row, and every damn one went to the same guy."
+    },
+    {
+      "shotHint": "The tired rival droops. His partner looks at him.",
+      "narration": "He's the weaker player. You know it. He knows it. His partner really knows it."
+    },
+    {
+      "shotHint": "The same shot again, on purpose, for the point.",
+      "narration": "In a tournament, that's just smart. Do it all day."
+    },
+    {
+      "shotHint": "One ball to each rival, one after the other.",
+      "narration": "But if it's a Tuesday morning and you're playing for nothing, spread it around."
+    },
+    {
+      "shotHint": "A fast rally with the better rival.",
+      "narration": "Hit some at the good one. You'll get better, too."
+    },
+    {
+      "shotHint": "The tired rival looks up as you wind up again.",
+      "narration": "So do you keep picking on him, or do you let the poor bastard play?"
+    }
+  ]
+}

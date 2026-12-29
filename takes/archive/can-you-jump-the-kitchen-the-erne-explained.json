@@ -1,0 +1,71 @@
+{
+  "hook": "Legal or fault?",
+  "beats": [
+    {
+      "visual": {
+        "camera": "court"
+      },
+      "shotHint": "Volley above the kitchen corner with the trailing shoe circled.",
+      "narration": "You just jumped over the kitchen and absolutely demolished your opponent."
+    },
+    {
+      "visual": {
+        "camera": "court"
+      },
+      "shotHint": "The opponent throws up both hands and points at the kitchen.",
+      "narration": "Naturally, he's pissed. He's pointing at the kitchen. He's explaining the rules. He's getting quite emotional."
+    },
+    {
+      "visual": {
+        "camera": "court"
+      },
+      "shotHint": "Follow both feet back over the corner in slow motion.",
+      "narration": "There's just one small problem. You never touched it."
+    },
+    {
+      "visual": {
+        "camera": "court"
+      },
+      "shotHint": "Name the Erne as the player jumps.",
+      "narration": "This is called an Erne."
+    },
+    {
+      "visual": {
+        "camera": "court"
+      },
+      "shotHint": "Follow a dink down the sideline.",
+      "narration": "When your opponent dinks down the sideline,"
+    },
+    {
+      "visual": {
+        "camera": "court"
+      },
+      "shotHint": "Trace takeoff, the diagonal path and the landing outside the sideline.",
+      "narration": "you jump diagonally from behind the kitchen line, clear the corner and land outside the sideline."
+    },
+    {
+      "visual": {
+        "camera": "court"
+      },
+      "shotHint": "Show the ball crossing the plane, paddle contact and clearance from the net.",
+      "narration": "Let the whole ball cross the net. Hit it first. Then follow through. Don't touch the net. Perfectly legal."
+    },
+    {
+      "visual": {
+        "camera": "court"
+      },
+      "shotHint": "The opponent flips open the rulebook to page thirty.",
+      "narration": "Your opponent is now on page thirty of the fucking rulebook."
+    },
+    {
+      "visual": {
+        "camera": "court"
+      },
+      "shotHint": "Paddle IQ tosses the ball, catches it and winks.",
+      "narration": "Follow for more pickleball tips."
+    }
+  ],
+  "niche": "pickleball",
+  "title": "Can You Jump the Kitchen? The Erne Explained",
+  "caption": "You volley over the kitchen and land outside the sideline. What’s your call? Watch both shoes on the replay.\n\n#Pickleball #Erne #PickleballTips #PickleballRules #PaddleIQ"
+}

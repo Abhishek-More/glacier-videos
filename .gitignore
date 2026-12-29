@@ -1,5 +1,6 @@
 node_modules/
 .env*
+!.env.example
 .venv/
 __pycache__/
 .DS_Store
@@ -15,3 +16,13 @@ takes/**/*.jpg
 takes/**/*.webp
 takes/**/*.png
 !takes/paddle-iq/*.png
+# The best videos, kept as references for new ones.
+!takes/crux-dec24/smear/storyboard.jpg
+!takes/crux-dec24-2/heel/storyboard.jpg
+!takes/crux-dec24-2/rock/storyboard.jpg
+!takes/crux-dec29/hip/sheet.jpg
+!takes/glow/lips/sheet.jpg
+!takes/glow/seven/sheet.jpg
+!takes/glow/shave/sheet.jpg
+!takes/paddle-iq/debate/drive/sheet.jpg
+!takes/paddle-iq/debate/poach/sheet.jpg

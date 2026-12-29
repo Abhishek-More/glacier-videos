@@ -1,0 +1,32 @@
+{
+  "niche": "pickleball",
+  "title": "Stop Hitting Your Return So Hard",
+  "hook": "Your return of serve doesn't have to be hard.",
+  "caption": "A high, deep return gives you time to reach the kitchen line and keeps the other team back. Hit it hard only if you can keep it deep. Hard or deep, which one is yours?\n\n#Pickleball #ReturnOfServe #PickleballTips #PaddleIQ",
+  "beats": [
+    {
+      "shotHint": "You blast a low return. The ball is a streak skimming over the net.",
+      "narration": "Your return of serve doesn't have to be hard. A slower, deeper one is often better."
+    },
+    {
+      "shotHint": "The ball is already coming back while you're caught halfway to the kitchen.",
+      "narration": "When you hit it hard, it comes back fast, and you're still running in."
+    },
+    {
+      "shotHint": "A high green arc over the net lands just inside the far baseline.",
+      "narration": "So send it high, and send it deep, close to their baseline."
+    },
+    {
+      "shotHint": "The ball hangs in the air while you walk up to the kitchen line.",
+      "narration": "While it's in the air, you have time to get to the kitchen line."
+    },
+    {
+      "shotHint": "The rival is pushed behind the baseline, far from the net.",
+      "narration": "And their next shot has to come from all the way back there."
+    },
+    {
+      "shotHint": "You at the baseline, both paths drawn: low and fast, high and deep.",
+      "narration": "So do you hit your return hard, or do you hit it deep?"
+    }
+  ]
+}

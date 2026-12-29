@@ -1,0 +1,32 @@
+{
+  "niche": "pickleball",
+  "title": "Stop Running All the Way to the Kitchen",
+  "hook": "You ran right into that one.",
+  "caption": "Move up while your shot is in the air, then stop with your feet wide when they're about to hit. Play the ball, then go again. Do you stop, or run the whole way?\n\n#Pickleball #PickleballStrategy #PickleballTips #PaddleIQ",
+  "beats": [
+    {
+      "shotHint": "You're in a full sprint at the kitchen as a hard ball arrives right at your shoes.",
+      "narration": "You ran straight for the kitchen, and the ball went right at your shoes."
+    },
+    {
+      "shotHint": "Still running, you reach down and miss it.",
+      "narration": "Of course it did. You can't hit shit while you're still running."
+    },
+    {
+      "shotHint": "The rival's paddle goes back and you stop dead, feet wide, paddle in front.",
+      "narration": "So watch their paddle. When they're about to swing, stop. Feet wide, paddle out in front."
+    },
+    {
+      "shotHint": "You block the low ball softly over the net, then run forward.",
+      "narration": "Hit the ball. Then go again."
+    },
+    {
+      "shotHint": "The stops are marked on the court on the way to the kitchen line.",
+      "narration": "It might take you two or three stops to get up there. That's fine."
+    },
+    {
+      "shotHint": "At the kitchen line, looking at the camera.",
+      "narration": "So do you stop, or do you just run in and fucking pray?"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "niche": "bouldering",
+  "title": "Stop Climbing Before You Read the Wall",
+  "hook": "Your hands are crossed. Again.",
+  "caption": "Before you get on, find the last hold. Work backward and pick a hand for each one. Do you plan the whole climb, or figure it out up there?\n\n#Bouldering #ClimbingTips #RouteReading #CruxLab",
+  "beats": [
+    {
+      "shotHint": "Halfway up with both arms crossed over each other, stuck.",
+      "narration": "You're halfway up, and your arms are crossed. You've got no idea what's next."
+    },
+    {
+      "shotHint": "On the mat, one quick glance at the wall, then straight on.",
+      "narration": "That's because you looked at this climb for about one damn second."
+    },
+    {
+      "shotHint": "Standing back, pointing up at the last hold. Left and right marks appear on each hold, top to bottom.",
+      "narration": "Before you get on, find the last hold. Then work backward, and pick a hand for each one."
+    },
+    {
+      "shotHint": "The same climb, hands landing on the marked holds in order.",
+      "narration": "Now it's left, right, left, right. No crossed arms. No panic."
+    },
+    {
+      "shotHint": "Holding the last hold, looking back down.",
+      "narration": "So do you plan the whole climb, or just get on and fucking hope?"
+    }
+  ]
+}

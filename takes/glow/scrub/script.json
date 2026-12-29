@@ -1,0 +1,40 @@
+{
+  "niche": "beauty",
+  "title": "You're Exfoliating Too Hard",
+  "hook": "Your face should not be sore.",
+  "caption": "Use light, circular motions for about 30 seconds, rinse with lukewarm water and put on moisturizer right away. Skip it if you have a sunburn or an open cut. How often do you exfoliate?\n\nSource: American Academy of Dermatology, how to safely exfoliate at home.\n\n#SkinCare #Exfoliating #SensitiveSkin #GlowTheory",
+  "beats": [
+    {
+      "shotHint": "Half the face is bright red and raw from a scrub brush pressed hard into the cheek.",
+      "narration": "You scrubbed your face for five minutes, and now it's red and sore."
+    },
+    {
+      "shotHint": "Close on the skin: dead cells lift off, then too much scrubbing turns it red.",
+      "narration": "Exfoliating removes dead skin cells, but too much of it irritates your skin."
+    },
+    {
+      "shotHint": "Light circles on the cheek next to a timer that counts to thirty.",
+      "narration": "Use light, circular motions, and stop after about thirty seconds."
+    },
+    {
+      "shotHint": "Lukewarm water runs over the face.",
+      "narration": "Then rinse your face with lukewarm water, not hot water."
+    },
+    {
+      "shotHint": "Moisturizer goes on straight after the rinse.",
+      "narration": "Apply moisturizer right away, because exfoliating can dry out your skin."
+    },
+    {
+      "shotHint": "A sunburned face, then a cheek with a bandage. The scrub is put away.",
+      "narration": "Don't exfoliate at all if you have a sunburn or an open cut."
+    },
+    {
+      "shotHint": "A calendar with too many days marked, then only a few.",
+      "narration": "If your skin is often red, you may be exfoliating too often."
+    },
+    {
+      "shotHint": "Happy face, holding the prop from this video and waving.",
+      "narration": "Follow for more tips about skincare."
+    }
+  ]
+}

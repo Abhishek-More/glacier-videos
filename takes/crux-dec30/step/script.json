@@ -1,0 +1,36 @@
+{
+  "niche": "bouldering",
+  "title": "Why You Can't Get Your Foot That High",
+  "hook": "Your foot stops just below the hold.",
+  "caption": "If you can't lift your foot high enough, your hips may be too close to the wall. Straighten your arms, move your hips back, place your toe, then bring your hips in over it. Is it your flexibility, or your hips?\n\n#Bouldering #ClimbingTips #HighStep #CruxLab",
+  "beats": [
+    {
+      "shotHint": "A raised shoe shaking a few inches under a hold at waist height, knee jammed at the wall.",
+      "narration": "Your foot is a few inches below that hold, and you can't lift it any higher."
+    },
+    {
+      "shotHint": "The foot strains up again and drops back.",
+      "narration": "You might think you need to be more flexible. But look at your hips."
+    },
+    {
+      "shotHint": "Side view: hips tight to the wall, the bent knee has no space in front of it.",
+      "narration": "They're so close to the wall that your knee has no room to come up."
+    },
+    {
+      "shotHint": "Side view: arms straighten, hips move back, a clear gap opens.",
+      "narration": "So straighten your arms, and move your hips back."
+    },
+    {
+      "shotHint": "The knee turns out and the shoe rises through the gap onto the hold.",
+      "narration": "Now there's room. Turn your knee out, and set your toe on the hold."
+    },
+    {
+      "shotHint": "Hips travel back in over the high shoe, then the leg straightens.",
+      "narration": "Then bring your hips in, right over that foot, and stand up."
+    },
+    {
+      "shotHint": "Standing tall on the high foot, relaxed.",
+      "narration": "So was it your flexibility, or was it your hips?"
+    }
+  ]
+}

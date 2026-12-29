@@ -1,0 +1,36 @@
+{
+  "niche": "bouldering",
+  "title": "Stop Standing on the Middle of Your Foot",
+  "hook": "Your arch is on the foothold.",
+  "caption": "Stand on the tip of your shoe, over your big toe. Your foot can pivot, your heel can rise and your reach gets longer. Which part of your foot do you usually stand on?\n\n#Bouldering #ClimbingTips #Footwork #CruxLab",
+  "beats": [
+    {
+      "shotHint": "The middle of the shoe sits on a foothold while the hand stops short of the next hold.",
+      "narration": "You're standing on this foothold with the middle of your foot, and your next hold is just out of reach."
+    },
+    {
+      "shotHint": "Close on the flat shoe, stuck in place on the hold.",
+      "narration": "With your arch on the hold, your foot can't turn, and your heel can't rise."
+    },
+    {
+      "shotHint": "The shoe comes off and its tip goes back on the same hold.",
+      "narration": "Put the tip of your shoe on the hold instead, right under your big toe."
+    },
+    {
+      "shotHint": "The shoe pivots on its tip and the hips turn toward the wall.",
+      "narration": "Now your foot can pivot, so your hips can turn toward the wall."
+    },
+    {
+      "shotHint": "The heel rises, the body goes up and the hand takes the hold.",
+      "narration": "You can also lift your heel, which adds a few inches to your reach."
+    },
+    {
+      "shotHint": "Looking down at the foothold as the toe is placed once.",
+      "narration": "Watch your toe until it's on the hold, and then stand up."
+    },
+    {
+      "shotHint": "The heel moves up and down while the tip stays still.",
+      "narration": "If your heel can move up and down, your foot is in the right place."
+    }
+  ]
+}
