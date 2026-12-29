@@ -18,11 +18,10 @@ has ffmpeg 'brew install ffmpeg'; has ffprobe 'brew install ffmpeg'
 ffmpeg -hide_banner -encoders 2>/dev/null | grep -q h264_videotoolbox && ok 'ffmpeg h264_videotoolbox' || no 'h264_videotoolbox in ffmpeg: brew install ffmpeg'
 for font in '/System/Library/Fonts/Avenir Next.ttc' '/System/Library/Fonts/Supplemental/Arial Rounded Bold.ttf'; do [ -f "$font" ] && ok "$font" || no "$font, which comes with macOS"; done
 [ -d node_modules/zod ] && ok 'node_modules' || no 'node_modules: pnpm install'
-for file in "$RIG" blender/bathroom.py takes/paddle-iq/jan-rules/props.py takes/paddle-iq/debate/common.py takes/glow/common.py; do [ -f "$file" ] && ok "${file#"$ROOT"/}" || no "$file: this checkout is incomplete"; done
+for file in "$RIG" blender/bathroom.py takes/paddle-iq/common.py takes/glow/common.py; do [ -f "$file" ] && ok "${file#"$ROOT"/}" || no "$file: this checkout is incomplete"; done
 claude auth status --json 2>/dev/null | jq -e '.loggedIn and .authMethod == "claude.ai"' >/dev/null && ok 'Claude Code login' || no 'Claude Code signed in to a claude.ai plan: claude auth login. The final quality check uses it'
 
 key() { sed -n "s/^$1=//p" .env 2>/dev/null | tail -1 | tr -d "\"'"; }
-[ "$(key VOICE_PROVIDER)" = elevenlabs ] && ok 'VOICE_PROVIDER=elevenlabs' || no 'VOICE_PROVIDER=elevenlabs in .env: cp .env.example .env. Without it you get a different voice'
 voice=$(key ELEVENLABS_VOICE_ID)
 [ -n "$voice" ] || voice=$(grep ELEVENLABS_VOICE_ID lib/voice.ts | cut -d "'" -f 2)
 api() { curl -s --max-time 20 -H @<(echo "xi-api-key: $(key ELEVENLABS_API_KEY)") "https://api.elevenlabs.io/v1/$1"; }

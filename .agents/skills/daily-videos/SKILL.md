@@ -21,15 +21,15 @@ A normal day is three videos per channel, nine in all, each on YouTube and Faceb
 
 1. Run `bash tools/doctor.sh`. Stop on anything missing. Nine videos use about 780 ElevenLabs credits.
 2. Run `stats`. Find the slots that are already taken, and the best and worst videos for each channel. Judge each platform on its own, and don't judge videos less than two days old.
-3. Look at the contact sheets of the winners. Copy their format and animation, not their topic.
-4. Pick topics no earlier title covers: check `stats` and `find takes -name script.json -exec jq -r .title {} +`.
+3. Look at the contact sheets of the winners. Copy their format and animation, not their topic or wording: some older ones swear.
+4. Pick topics no earlier title covers: check `stats`, `takes/topics.md` and `find takes -name script.json -exec jq -r .title {} +`.
 5. Find a source for every tip before writing. For Glow Theory use dermatology bodies or medical sites, keep words like "can" and "may", and promise no cures.
 
 What the winners shared, as of December 29, 2026. Check it against `stats`:
 
-- **Paddle IQ:** contradict common advice in the first line, show it with red and green court or drawn ball paths, end on a question to the viewer. See `takes/paddle-iq/debate/{poach,drive}/sheet.jpg`.
-- **Crux Lab:** footwork. Show the mistake, point at the cause, show the fix. See `takes/crux-dec24-2/{rock,heel}/storyboard.jpg`, `takes/crux-dec24/smear/storyboard.jpg`, and `takes/crux-dec29/hip/sheet.jpg` for the current look.
-- **Glow Theory:** one exaggerated problem from an everyday habit, and props with faces or big labels. Ends on the wave and "Follow for more tips about skincare." See `takes/glow/{lips,shave,seven}/sheet.jpg`.
+- **Paddle IQ:** contradict common advice in the first line, show it with red and green court or drawn ball paths, end on a question to the viewer. See `references/paddle-{poach,drive}.jpg`, from `takes/paddle-iq/{poach,drive}`.
+- **Crux Lab:** footwork. Show the mistake, point at the cause, show the fix. See `references/crux-{high-foothold,heel-hook,blank-wall}.jpg`, and `references/crux-current-look.jpg` for how takes look now (`takes/crux-dec29/hip`).
+- **Glow Theory:** one exaggerated problem from an everyday habit, and props with faces or big labels. Ends on the wave and "Follow for more tips about skincare." See `references/glow-{lips,shave,seven}.jpg`, from `takes/glow/{lips,shave,seven}`.
 - Cutting faster didn't help. The opening picture and clear visuals did.
 
 ## 2. Write and record

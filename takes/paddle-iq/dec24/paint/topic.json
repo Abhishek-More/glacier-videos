@@ -1,7 +1,0 @@
-{
-  "source": "https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf",
-  "slug": "three-serve-line-quiz",
-  "mistake": "Treating every line on the serve the same way.",
-  "fix": "Check which line the ball landed on in the diagonal box.",
-  "why": "The kitchen line belongs to the non-volley zone, unlike the centerline and baseline."
-}

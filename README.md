@@ -27,10 +27,12 @@ You need a Mac with Apple silicon. Fonts, video encoding and the render script a
 
    ```sh
    gh auth login
-   gh repo clone Abhishek-More/glacier-videos && cd glacier-videos
+   gh repo clone Abhishek-More/glacier-videos -- --depth 1 && cd glacier-videos
    pnpm install
    cp .env.example .env       # then add the ElevenLabs key
    ```
+
+   `--depth 1` skips the old history, which is large.
 
    The ElevenLabs account needs a paid plan, for the commercial license. The voice is Sawyer, from their Voice Library.
 
@@ -50,7 +52,7 @@ You need a Mac with Apple silicon. Fonts, video encoding and the render script a
 
    It lists what's missing and how to fix it. It changes nothing and spends no credits.
 
-`.env` and `video.mp4` files aren't in git. When you move to a new Mac, copy `.env` yourself, along with any finished videos you want to keep.
+`.env` and finished videos aren't in git. When you move to a new Mac, copy `.env` yourself, along with any finished videos you want to keep.
 
 ## Make a video
 
@@ -68,7 +70,7 @@ T=takes/glow/example
    |---|---|---|
    | Crux Lab | `takes/crux-<date>/<name>` | `common.py`, `finish.py`, copied for each day with `crux_batch takes/crux-dec31 takes/crux-dec30` |
    | Glow Theory | `takes/glow/<name>` | `common.py`, `finish.py` |
-   | Paddle IQ | `takes/paddle-iq/debate/<name>` | `common.py`, `paths.py`, `finish.py` |
+   | Paddle IQ | `takes/paddle-iq/<name>` | `common.py`, `paths.py`, `props.py`, `finish.py` |
 
    Names must be new and lower case. `finish.py` uses them to find each take's titles and sounds.
 
@@ -120,14 +122,13 @@ Glacier deletes its copy of a video 2 days after it posts, so keep the `video.mp
 | Post | `publish` | `video.mp4`, `script.json` | `media.json`, Glacier's database |
 
 - `blender/`: the characters, climbing wall, court, bathroom and animation helpers
-- `takes/`: one folder per video. Takes up to December 30, 2026 use the older voice, in `Brian/`
+- `takes/`: one folder per video, with its script, voice and animation. Everything else in a take is rebuilt from those. Takes up to December 30, 2026 use an older voice, Brian
+- `takes/topics.md`: topics used by older videos that are no longer here
+- `references/`: contact sheets of the best videos, to copy their format and look
 - `tools/lib.sh`: every command above, each with a short comment
 - `lib/`: voice, script checks and the final quality check
-- `scripts/`, `takes/voice-tests/`: older scripts and voice samples, kept for reference
 
-Every Crux Lab take opens `takes/crux-sloper-motion/sloper.blend`, and Paddle IQ takes use `takes/paddle-iq/jan-rules/props.py`. Don't delete either. `audit` checks reach, contacts and ball flight. For Glow Theory it also fails if anything tagged with `solid()` passes through something else, so tag new props.
-
-Older Paddle IQ takes that end on a shared sign-off also need the frames from `takes/paddle-iq/rules-24/outro/Follow.blend`. New ones don't.
+Every Crux Lab take opens `blender/crux-wall.blend`. `audit` checks reach, contacts and ball flight. For Glow Theory it also fails if anything tagged with `solid()` passes through something else, so tag new props.
 
 **What stays the same on another Mac:** the scripts, the voice settings, the fonts and every pose. A new recording of the same script differs slightly each time, and another graphics chip can change some pixels by an amount you won't see.
 
@@ -139,4 +140,4 @@ Older Paddle IQ takes that end on a shared sign-off also need the frames from `t
 - **`produce` waits forever:** another render is running, or one crashed. If no Blender is running, `rmdir /tmp/glacier-videos-render.lock`.
 - **The quality check rejects it:** the message says which frame and why. Fix it, bake the master again and run `produce`.
 - **`Already recorded`:** you've paid for this voice. Delete `voice.wav` only if the script changed.
-- **Out of credits:** add some in ElevenLabs. Don't set `VOICE_PROVIDER=local` for a real video: it's a different voice.
+- **Out of credits:** add some in ElevenLabs.

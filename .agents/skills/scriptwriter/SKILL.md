@@ -16,9 +16,9 @@ Always narrate in second person, across every niche and format. Use “you” or
 
 Never use curse words, in any niche: not in narration, titles, hooks, captions or on-screen text. That includes mild ones like “damn” and “hell”, censored spellings and bleeps. Leave out slang, insults, innuendo and jokes at the viewer's expense too. Formal means precise and respectful, not stiff: use complete sentences and everyday words, and define any technical term in a few words.
 
-Read it aloud. Vary sentence length and keep each sentence to one idea. Use commas and periods for pauses. Leave out stage directions and quotation marks around dialogue: Kokoro attaches opening quotes to the preceding word and breaks caption alignment. Cut any line that doesn't help the viewer understand or do the tip.
+Read it aloud. Vary sentence length and keep each sentence to one idea. Use commas and periods for pauses. Leave out stage directions and quotation marks around dialogue. Cut any line that doesn't help the viewer understand or do the tip.
 
-Many scripts in `scripts/` and `takes/` use an older comic style with swearing. Use them for shot timing and file format only, never for tone or wording. Keep narration to 50 to 150 words, spell out numbers and keep it speakable by one voice.
+Some older scripts in `takes/paddle-iq/` use a comic style with swearing. Use them for shot timing and file format only, never for tone or wording. Keep narration to 50 to 150 words, spell out numbers and keep it speakable by one voice.
 
 Pair each spoken beat with a separate `shotHint`: one short, concrete action, contrast or reveal for the director, at most 160 characters. Stick to what the approved tip can show. Keep directions out of `narration`.
 

@@ -10,7 +10,7 @@ for (const dir of process.argv.slice(2)) {
   if (fs.existsSync(`${dir}/voice.wav`)) throw new Error(`Already recorded: ${dir}`);
   const save = (name: string, value: unknown) => fs.writeFileSync(`${dir}/${name}.json`, JSON.stringify(value, null, 2));
   const { beats } = Script.parse(JSON.parse(fs.readFileSync(`${dir}/script.json`, 'utf8')));
-  const original = await narrate(beats.map(beat => beat.narration).join(' '), `${dir}/original`, undefined, usage => save('usage', usage));
+  const original = await narrate(beats.map(beat => beat.narration).join(' '), `${dir}/original`, usage => save('usage', usage));
   run('ffmpeg', ['-v', 'error', '-y', '-i', `${dir}/original/voice.wav`, '-af', `atempo=${SPEED}`, '-ar', '24000', `${dir}/voice.wav`]);
   const duration = Number(run('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', `${dir}/voice.wav`], { encoding: 'utf8' }));
   const words = original.words.map(word => ({ ...word, start: word.start / SPEED, end: Math.min(duration, word.end / SPEED) }));

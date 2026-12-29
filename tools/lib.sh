@@ -1,7 +1,7 @@
-# source tools/lib.sh   Every command takes a take folder, for example takes/crux-dec25/dab. Needs bash.
+# source tools/lib.sh   Every command takes a take folder, for example takes/crux-dec30/legs. Needs bash.
 ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
 BL=/Applications/Blender.app/Contents/MacOS/Blender
-RIG=$ROOT/takes/crux-sloper-motion/sloper.blend   # Climbing wall and Pip, opened by every Crux Lab take.
+RIG=$ROOT/blender/crux-wall.blend   # Climbing wall and Pip, opened by every Crux Lab take.
 blend() { "$BL" -b --factory-startup --python-exit-code 1 "$@"; }
 niche() { jq -r .niche "$1/script.json"; }
 
@@ -9,7 +9,7 @@ niche() { jq -r .niche "$1/script.json"; }
 bake() { local d rig=(); d=$(cd "$1" && pwd) || return; [ "$(niche "$d")" = bouldering ] && rig=("$RIG")
   blend "${rig[@]}" -P "$d/animate.py" -- "$(basename "$d")" "$2" >"$d/$2.log" 2>&1 || { tail -20 "$d/$2.log"; return 1; }
   grep -E '^(Baked|Checked)' "$d/$2.log"; }
-# board <take> : the proof poses without captions, in board.jpg. Paddle IQ takes only caption a full render.
+# board <take> : the proof poses without captions, in board.jpg. finish <take> proof adds them.
 board() { magick montage "$1"/frames/shot_*.png -tile 9x -geometry 150x267+1+1 "$1/board.jpg"; }
 # Glow Theory takes are also checked for anything passing through anything else.
 audit() { blend "$1/$(basename "$1").blend" -P "$ROOT/tools/audit.py" | grep -E 'AUDIT|Error'; [ "${PIPESTATUS[0]}" = 0 ] || return 1
